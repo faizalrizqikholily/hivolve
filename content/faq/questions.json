@@ -1,7 +1,42 @@
 [
-  { "question": "Apakah HIV menular melalui pelukan?", "answer": "Tidak. HIV tidak menular melalui kontak sehari-hari seperti pelukan, bersalaman, atau berbagi makanan." },
-  { "question": "Apakah HIV sama dengan AIDS?", "answer": "Tidak. HIV adalah virus, sedangkan AIDS adalah tahap lanjut dari infeksi HIV yang tidak diobati. Perawatan dapat mencegah perkembangan HIV." },
-  { "question": "Kapan saya harus mencari PEP?", "answer": "Jika merasa mungkin terpapar HIV, segera hubungi layanan kesehatan. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan." },
-  { "question": "Bisakah gejala memastikan status HIV?", "answer": "Tidak. Gejala saja tidak dapat memastikan status HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat." },
-  { "question": "Apa itu ARV?", "answer": "ARV adalah terapi antiretroviral yang digunakan untuk mengendalikan HIV. Keputusan pengobatan perlu dibahas dengan tenaga kesehatan." }
+  {
+    "question": "Apakah HIV menular melalui pelukan atau berbagi makanan?",
+    "answer": "Tidak. HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk."
+  },
+  {
+    "question": "Bagaimana HIV dapat menular?",
+    "answer": "HIV dapat ditularkan melalui cairan tubuh tertentu ketika virus masuk ke tubuh orang lain, misalnya melalui hubungan seksual tanpa metode pencegahan, berbagi alat suntik, atau dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Situasi tiap orang berbeda."
+  },
+  {
+    "question": "Apakah HIV sama dengan AIDS?",
+    "answer": "Tidak. HIV adalah virus, sedangkan AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Perawatan dapat membantu mencegah perkembangan HIV."
+  },
+  {
+    "question": "Kapan saya harus mencari PEP?",
+    "answer": "Jika merasa mungkin baru terpapar HIV, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan."
+  },
+  {
+    "question": "Apa perbedaan PrEP dan PEP?",
+    "answer": "PrEP adalah pilihan obat pencegahan sebelum kemungkinan paparan bagi orang yang dapat memperoleh manfaat darinya. PEP adalah obat darurat setelah kemungkinan paparan dan harus dimulai dalam waktu 72 jam. Tenaga kesehatan dapat membantu menilai pilihan yang sesuai."
+  },
+  {
+    "question": "Bisakah gejala memastikan status HIV?",
+    "answer": "Tidak. Gejala saja tidak dapat memastikan status HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahuinya."
+  },
+  {
+    "question": "Apa itu ARV?",
+    "answer": "ARV adalah terapi antiretroviral yang digunakan untuk mengendalikan HIV. Jenis pengobatan dan pemantauan perlu dibahas dengan tenaga kesehatan."
+  },
+  {
+    "question": "Apa arti U=U?",
+    "answer": "U=U berarti undetectable = untransmittable. Orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual. Tenaga kesehatan membantu memantau viral load."
+  },
+  {
+    "question": "Apakah HIV dapat menular melalui gigitan nyamuk?",
+    "answer": "Tidak. HIV tidak menular melalui gigitan nyamuk."
+  },
+  {
+    "question": "Dapatkah perawatan membantu mencegah penularan HIV ke bayi?",
+    "answer": "Pemeriksaan, pengobatan, dan perawatan yang sesuai dapat sangat mengurangi risiko penularan HIV dari orang tua ke bayi. Rencana perawatan perlu dibahas dengan tenaga kesehatan."
+  }
 ]

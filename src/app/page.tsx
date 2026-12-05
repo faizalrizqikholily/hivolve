@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import HivDataHighlights from "../components/hiv-data-highlights";
 import { articles, programs } from "../lib/content";
 
 const shortcuts = [
@@ -54,6 +56,8 @@ export default function Home() {
           </div>
         </section>
 
+        <HivDataHighlights />
+
         <section className="section-pad container">
           <div className="section-heading">
             <p className="eyebrow">PENGETAHUAN TANPA PENGHAKIMAN</p>
@@ -63,7 +67,10 @@ export default function Home() {
           <div className="article-grid">
             {articles.slice(0, 3).map((article, index) => (
               <Link className="article-card" href={`/know-hiv/${article.slug}`} key={article.slug}>
-                <div className={`article-art article-art-${index + 1}`}><span>{["01", "02", "03"][index]}</span><span className="article-symbol">{["✳", "↔", "♡"][index]}</span></div>
+                <div className={`article-art article-art-${index + 1}`}>
+                  <Image src={article.illustration} alt="" fill sizes="(max-width: 720px) 100vw, 33vw" />
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
                 <div className="article-meta"><span>{article.category}</span><span>{article.readingTime} menit baca</span></div>
                 <h3>{article.title}</h3><p>{article.description}</p><span className="card-link">Baca selengkapnya <span aria-hidden="true">→</span></span>
               </Link>

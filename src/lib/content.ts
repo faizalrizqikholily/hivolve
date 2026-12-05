@@ -12,6 +12,7 @@ const articleSchema = z.object({
   category: z.string(),
   readingTime: z.number().int().positive(),
   description: z.string(),
+  illustration: z.string().startsWith("/illustrations/"),
   lastReviewed: z.string(),
   reviewStatus: z.string(),
   sections: z.array(z.object({ heading: z.string(), paragraphs: z.array(z.string()) })),

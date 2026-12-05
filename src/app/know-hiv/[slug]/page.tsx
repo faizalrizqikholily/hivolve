@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageIntro from "../../../components/page-intro";
@@ -28,7 +29,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <p>Terakhir ditinjau<br /><strong>{article.lastReviewed}</strong></p>
         </aside>
         <div className="article-body">
-          <div className="notice-callout"><span aria-hidden="true">i</span><p>Informasi kesehatan di halaman ini perlu ditinjau tenaga kesehatan sebelum dipublikasikan.</p></div>
+          <div className="article-illustration"><Image src={article.illustration} alt="" fill sizes="(max-width: 720px) 100vw, 720px" priority /></div>
+          <div className="notice-callout"><span aria-hidden="true">i</span><p>{article.reviewStatus}. Informasi ini bersifat edukasi umum, bukan pengganti konsultasi tenaga kesehatan.</p></div>
           {article.sections.map((section, index) => <section id={`section-${index + 1}`} key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}
           <div className="article-sources"><h2>Sumber tepercaya</h2><ul>{article.references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.label} <span aria-hidden="true">↗</span></a></li>)}</ul></div>
           <Link className="text-link" href="/know-hiv">← Kembali ke semua topik</Link>

@@ -5,14 +5,33 @@
     "category": "Dasar HIV",
     "readingTime": 3,
     "description": "Mengenal HIV, bagaimana virus ini bekerja, dan mengapa informasi yang tepat itu penting.",
+    "illustration": "/illustrations/learning.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "Mengenal HIV", "paragraphs": ["HIV adalah singkatan dari human immunodeficiency virus. Virus ini menyerang sistem kekebalan tubuh, terutama sel CD4 yang membantu tubuh melawan infeksi.", "Dengan pengobatan antiretroviral (ARV) yang tepat, orang dengan HIV dapat menjaga kesehatannya dan menjalani kehidupan yang produktif."] },
-      { "heading": "HIV tidak sama dengan AIDS", "paragraphs": ["AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Diagnosis HIV bukan berarti seseorang pasti mengalami AIDS. Pengobatan dapat mencegah HIV berkembang ke tahap tersebut."] },
-      { "heading": "Informasi membantu mengurangi stigma", "paragraphs": ["HIV tidak menular melalui kontak sehari-hari seperti berpelukan, berbagi makanan, atau berjabat tangan. Gunakan sumber kesehatan tepercaya untuk memahami cara penularan dan pencegahannya."] }
+      {
+        "heading": "Mengenal HIV",
+        "paragraphs": [
+          "HIV adalah singkatan dari human immunodeficiency virus. Virus ini menyerang sistem kekebalan tubuh, terutama sel CD4 yang membantu tubuh melawan infeksi.",
+          "Dengan pengobatan antiretroviral (ARV) dan dukungan layanan kesehatan, orang dengan HIV dapat menjaga kesehatannya dan menjalani kehidupan yang produktif."
+        ]
+      },
+      {
+        "heading": "HIV tidak sama dengan AIDS",
+        "paragraphs": [
+          "AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Diagnosis HIV bukan berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah HIV berkembang ke tahap tersebut."
+        ]
+      },
+      {
+        "heading": "Informasi membantu mengurangi stigma",
+        "paragraphs": [
+          "HIV tidak menular melalui kontak sehari-hari seperti berpelukan, berbagi makanan, atau berjabat tangan. Gunakan sumber kesehatan tepercaya untuk memahami cara penularan dan pencegahannya."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "slug": "hiv-dan-aids",
@@ -20,55 +39,133 @@
     "category": "Dasar HIV",
     "readingTime": 4,
     "description": "Memahami perbedaan antara virus HIV dan kondisi AIDS dengan bahasa sederhana.",
+    "illustration": "/illustrations/learning.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "HIV adalah virus", "paragraphs": ["HIV menyerang sistem kekebalan tubuh. Seseorang dapat hidup dengan HIV tanpa mengalami AIDS, terutama dengan diagnosis dan pengobatan yang tepat."] },
-      { "heading": "AIDS adalah tahap lanjut", "paragraphs": ["AIDS adalah kondisi yang dapat terjadi bila HIV tidak ditangani dan sistem kekebalan tubuh menjadi sangat lemah. Perawatan medis dapat membantu mencegah perkembangan ini."] }
+      {
+        "heading": "HIV adalah virus",
+        "paragraphs": [
+          "HIV menyerang sistem kekebalan tubuh. Seseorang dapat hidup dengan HIV tanpa mengalami AIDS, terutama dengan diagnosis, pengobatan, dan perawatan yang tepat."
+        ]
+      },
+      {
+        "heading": "AIDS adalah tahap lanjut",
+        "paragraphs": [
+          "AIDS adalah kondisi yang dapat terjadi bila HIV tidak ditangani dan sistem kekebalan tubuh menjadi sangat lemah. Perawatan medis dapat membantu mencegah perkembangan ini."
+        ]
+      },
+      {
+        "heading": "Diagnosis bukan penilaian terhadap seseorang",
+        "paragraphs": [
+          "HIV adalah kondisi kesehatan, bukan cerminan karakter atau nilai seseorang. Dukungan yang menghormati privasi dan pilihan orang tersebut dapat membantu mereka mengakses perawatan."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "slug": "cara-penularan",
     "title": "Bagaimana HIV menular?",
     "category": "Penularan",
     "readingTime": 4,
-    "description": "Kenali cara penularan HIV dan bedakan fakta dari anggapan yang keliru.",
+    "description": "Kenali jalur penularan HIV dan bedakan fakta dari anggapan yang keliru.",
+    "illustration": "/illustrations/community.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "Cara HIV dapat menular", "paragraphs": ["HIV dapat ditularkan melalui cairan tubuh tertentu, terutama melalui hubungan seksual tanpa perlindungan, berbagi alat suntik, serta dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Situasi setiap orang berbeda; tenaga kesehatan dapat memberi informasi yang sesuai."] },
-      { "heading": "Kontak sehari-hari tidak menularkan HIV", "paragraphs": ["HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk."] }
+      {
+        "heading": "Cara HIV dapat menular",
+        "paragraphs": [
+          "HIV dapat ditularkan melalui cairan tubuh tertentu, seperti darah, semen, cairan vagina atau rektal, dan ASI, ketika virus masuk ke tubuh orang lain. Situasi yang dapat menimbulkan risiko meliputi hubungan seksual tanpa metode pencegahan, berbagi alat suntik, serta penularan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui.",
+          "Risiko bergantung pada situasi dan metode pencegahan yang digunakan. Tenaga kesehatan dapat memberi informasi dan pilihan yang sesuai tanpa menghakimi."
+        ]
+      },
+      {
+        "heading": "Kontak sehari-hari tidak menularkan HIV",
+        "paragraphs": [
+          "HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk. Berada di ruang yang sama atau menyentuh benda yang sama bukan jalur penularan HIV."
+        ]
+      },
+      {
+        "heading": "Jika khawatir tentang kemungkinan paparan",
+        "paragraphs": [
+          "Untuk kemungkinan paparan yang baru terjadi, segera hubungi layanan kesehatan untuk membahas PEP. PEP harus dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "slug": "pencegahan",
     "title": "Pilihan untuk mencegah HIV",
     "category": "Pencegahan",
     "readingTime": 5,
-    "description": "Pelajari pilihan pencegahan HIV, termasuk PrEP, PEP, kondom, dan tes.",
+    "description": "Kenali pilihan pencegahan HIV dan diskusikan yang sesuai dengan tenaga kesehatan.",
+    "illustration": "/illustrations/prevention.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "Pencegahan yang sesuai untukmu", "paragraphs": ["Pilihan pencegahan termasuk menggunakan kondom, tidak berbagi alat suntik, melakukan tes, serta berkonsultasi dengan tenaga kesehatan tentang PrEP. Pilihan yang tepat bergantung pada kebutuhan dan kondisi tiap orang."] },
-      { "heading": "PEP perlu ditangani segera", "paragraphs": ["Jika merasa mungkin baru terpapar HIV, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Jangan menunda mencari pertolongan."] }
+      {
+        "heading": "Pencegahan dapat disesuaikan",
+        "paragraphs": [
+          "Pilihan pencegahan dapat mencakup kondom, PrEP, tidak berbagi alat suntik, tes HIV, dan dukungan layanan kesehatan. Tidak ada satu pilihan yang sama untuk semua orang; tenaga kesehatan dapat membantu membahas pilihan dan kebutuhanmu."
+        ]
+      },
+      {
+        "heading": "PEP setelah kemungkinan paparan",
+        "paragraphs": [
+          "Jika merasa mungkin baru terpapar HIV, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Jangan menunggu munculnya gejala."
+        ]
+      },
+      {
+        "heading": "Privasi dan dukungan",
+        "paragraphs": [
+          "Kamu berhak mendapatkan informasi dan layanan yang menghormati privasi serta memperlakukanmu tanpa stigma. Tanyakan langsung kepada fasilitas kesehatan mengenai layanan yang tersedia."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+    ]
   },
   {
     "slug": "tes-hiv",
     "title": "Tentang tes HIV",
     "category": "Tes & perawatan",
     "readingTime": 4,
-    "description": "Mengapa tes penting, apa itu window period, dan ke mana mencari informasi.",
+    "description": "Mengapa tes penting, apa itu window period, dan bagaimana mencari informasi yang tepat.",
+    "illustration": "/illustrations/care.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "Tes adalah satu-satunya cara mengetahui status HIV", "paragraphs": ["Gejala tidak dapat memastikan apakah seseorang memiliki HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV secara akurat dan menjaga privasi."] },
-      { "heading": "Window period", "paragraphs": ["Setiap jenis tes memiliki window period, yaitu waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV dengan akurat. Tanyakan kepada tenaga kesehatan kapan perlu tes dan apakah tes ulang dibutuhkan."] }
+      {
+        "heading": "Tes adalah cara mengetahui status HIV",
+        "paragraphs": [
+          "Gejala tidak dapat memastikan apakah seseorang memiliki HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV."
+        ]
+      },
+      {
+        "heading": "Memahami window period",
+        "paragraphs": [
+          "Setiap jenis tes memiliki window period, yaitu waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV dengan akurat. Lama waktunya berbeda menurut jenis tes. Tanyakan kepada tenaga kesehatan kapan perlu tes dan apakah tes ulang dibutuhkan."
+        ]
+      },
+      {
+        "heading": "Tes dan privasi",
+        "paragraphs": [
+          "Sebelum tes, kamu dapat menanyakan proses, kerahasiaan, dan dukungan yang tersedia. Kamu tidak perlu membagikan hasil tes kepada orang lain di luar kebutuhan layanan kesehatan yang kamu pilih."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "slug": "pengobatan-arv",
@@ -76,12 +173,165 @@
     "category": "Tes & perawatan",
     "readingTime": 4,
     "description": "Gambaran umum pengobatan antiretroviral dan pentingnya dukungan tenaga kesehatan.",
+    "illustration": "/illustrations/care.svg",
     "lastReviewed": "Belum ditinjau",
     "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
     "sections": [
-      { "heading": "Apa itu ARV?", "paragraphs": ["Terapi antiretroviral (ARV) menggunakan obat untuk mengendalikan HIV. Pengobatan membantu orang dengan HIV menjaga kesehatan dan mengurangi jumlah virus di dalam tubuh."] },
-      { "heading": "Pengobatan bersifat personal", "paragraphs": ["Jenis obat dan keputusan perawatan perlu dibahas dengan tenaga kesehatan. Jangan memulai, menghentikan, atau mengubah pengobatan berdasarkan informasi umum di situs ini."] }
+      {
+        "heading": "Apa itu ARV?",
+        "paragraphs": [
+          "Terapi antiretroviral (ARV) menggunakan kombinasi obat untuk mengendalikan HIV. Pengobatan membantu orang dengan HIV menjaga kesehatan dan menurunkan jumlah virus di dalam tubuh."
+        ]
+      },
+      {
+        "heading": "Pengobatan bersifat personal",
+        "paragraphs": [
+          "Jenis obat, pemantauan, dan keputusan perawatan perlu dibahas dengan tenaga kesehatan. Jangan memulai, menghentikan, atau mengubah pengobatan berdasarkan informasi umum di situs ini."
+        ]
+      },
+      {
+        "heading": "Perawatan berkelanjutan",
+        "paragraphs": [
+          "Layanan kesehatan dapat membantu menjawab pertanyaan tentang pengobatan, efek samping, dan pemantauan. Jika ada hambatan untuk melanjutkan perawatan, bicarakan dengan tenaga kesehatan mengenai dukungan yang tersedia."
+        ]
+      }
     ],
-    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "slug": "prep-dan-pep",
+    "title": "PrEP dan PEP: dua pilihan pencegahan",
+    "category": "Pencegahan",
+    "readingTime": 5,
+    "description": "Pahami perbedaan waktu penggunaan PrEP dan PEP, serta siapa yang dapat memberi saran.",
+    "illustration": "/illustrations/prevention.svg",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      {
+        "heading": "PrEP digunakan sebelum kemungkinan paparan",
+        "paragraphs": [
+          "PrEP adalah obat pencegahan HIV bagi orang yang HIV-negatif dan dapat memperoleh manfaat darinya. Tenaga kesehatan membantu menentukan apakah PrEP sesuai, cara menggunakannya, serta tes dan pemantauan yang diperlukan."
+        ]
+      },
+      {
+        "heading": "PEP digunakan setelah kemungkinan paparan",
+        "paragraphs": [
+          "PEP adalah obat darurat setelah kemungkinan paparan HIV. Hubungi layanan kesehatan sesegera mungkin: PEP perlu dimulai dalam waktu 72 jam, dan semakin cepat dimulai semakin baik. Tenaga kesehatan akan menilai situasi dan langkah selanjutnya."
+        ]
+      },
+      {
+        "heading": "Keduanya bukan pengganti konsultasi",
+        "paragraphs": [
+          "Jangan memulai obat berdasarkan informasi di internet. Tanyakan kepada fasilitas kesehatan mengenai kelayakan, akses, penggunaan, dan tindak lanjut yang tepat untuk kondisimu."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "CDC — Preventing HIV with PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" },
+      { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+    ]
+  },
+  {
+    "slug": "u-equals-u",
+    "title": "U=U: apa artinya?",
+    "category": "Perawatan & relasi",
+    "readingTime": 4,
+    "description": "Kenali makna undetectable = untransmittable dan pentingnya konteks medis.",
+    "illustration": "/illustrations/community.svg",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      {
+        "heading": "Undetectable = Untransmittable",
+        "paragraphs": [
+          "U=U berarti undetectable = untransmittable. Bukti ilmiah menunjukkan orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual."
+        ]
+      },
+      {
+        "heading": "Pemantauan tetap penting",
+        "paragraphs": [
+          "Status viral load diketahui melalui pemeriksaan dan pemantauan layanan kesehatan. Diskusikan hasil serta jadwal pemeriksaan dengan tenaga kesehatan yang mendampingi."
+        ]
+      },
+      {
+        "heading": "Dukung tanpa stigma",
+        "paragraphs": [
+          "U=U adalah informasi kesehatan, bukan alasan untuk menekan seseorang agar membagikan statusnya. Hargai privasi, persetujuan, dan keputusan setiap orang."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "CDC — HIV Treatment as Prevention", "url": "https://www.cdc.gov/hiv/risk/art/index.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "slug": "hiv-dan-kehamilan",
+    "title": "HIV, kehamilan, dan kesehatan bayi",
+    "category": "Perawatan",
+    "readingTime": 4,
+    "description": "Gambaran umum pencegahan penularan HIV dari orang tua ke bayi melalui dukungan layanan kesehatan.",
+    "illustration": "/illustrations/care.svg",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      {
+        "heading": "Dukungan kesehatan dapat mengurangi risiko",
+        "paragraphs": [
+          "HIV dapat ditularkan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Pemeriksaan, pengobatan, dan perawatan yang sesuai dapat sangat mengurangi risiko penularan."
+        ]
+      },
+      {
+        "heading": "Rencana perawatan perlu dibuat bersama tenaga kesehatan",
+        "paragraphs": [
+          "Pilihan pengobatan, persalinan, pemberian makan bayi, dan tindak lanjut bergantung pada kondisi dan panduan medis. Bicarakan sedini mungkin dengan tenaga kesehatan; jangan mengubah pengobatan tanpa arahan mereka."
+        ]
+      },
+      {
+        "heading": "Perawatan yang menghormati privasi",
+        "paragraphs": [
+          "Setiap orang berhak memperoleh informasi dan dukungan tanpa stigma. Fasilitas kesehatan dapat menjelaskan pilihan yang tersedia dan menjaga informasi sesuai aturan privasi yang berlaku."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "slug": "dukungan-tanpa-stigma",
+    "title": "Cara mendukung tanpa stigma",
+    "category": "Dukungan & empati",
+    "readingTime": 3,
+    "description": "Bantu menciptakan lingkungan yang aman dengan empati, privasi, dan informasi yang benar.",
+    "illustration": "/illustrations/community.svg",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      {
+        "heading": "Mulai dengan mendengarkan",
+        "paragraphs": [
+          "Jangan mengasumsikan apa yang dibutuhkan seseorang. Dengarkan, tanyakan dukungan seperti apa yang mereka inginkan, dan hormati keputusan mereka."
+        ]
+      },
+      {
+        "heading": "Jaga privasi",
+        "paragraphs": [
+          "Status HIV dan informasi kesehatan adalah hal pribadi. Jangan membagikan atau menebak informasi tersebut tanpa persetujuan."
+        ]
+      },
+      {
+        "heading": "Gunakan bahasa yang menghormati",
+        "paragraphs": [
+          "Hindari menyalahkan atau memberi label. Sampaikan informasi dari sumber tepercaya dan dukung akses ke layanan kesehatan bila orang tersebut menginginkannya."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "UNAIDS — HIV-related stigma and discrimination", "url": "https://www.unaids.org/en/topic/stigma-discrimination" }
+    ]
   }
 ]
