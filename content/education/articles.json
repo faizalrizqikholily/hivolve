@@ -6,8 +6,11 @@
     "readingTime": 3,
     "description": "Mengenal HIV, bagaimana virus ini bekerja, dan mengapa informasi yang tepat itu penting.",
     "illustration": "/illustrations/learning.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "HIV menyerang sistem kekebalan tubuh, terutama sel CD4.",
+      "ARV membantu mengendalikan HIV; HIV tidak otomatis berkembang menjadi AIDS.",
+      "HIV tidak menular lewat pelukan atau berbagi makanan."
+    ],
     "sections": [
       {
         "heading": "Mengenal HIV",
@@ -40,8 +43,11 @@
     "readingTime": 4,
     "description": "Memahami perbedaan antara virus HIV dan kondisi AIDS dengan bahasa sederhana.",
     "illustration": "/illustrations/learning.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "HIV adalah virus; AIDS adalah tahap lanjut infeksi HIV yang tidak ditangani.",
+      "Diagnosis HIV tidak berarti seseorang pasti mengalami AIDS.",
+      "Perawatan yang tepat dapat membantu mencegah perkembangan HIV."
+    ],
     "sections": [
       {
         "heading": "HIV adalah virus",
@@ -73,8 +79,11 @@
     "readingTime": 4,
     "description": "Kenali jalur penularan HIV dan bedakan fakta dari anggapan yang keliru.",
     "illustration": "/illustrations/community.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "HIV menular melalui cairan tubuh tertentu ketika virus masuk ke tubuh orang lain.",
+      "Pelukan, bersalaman, makanan, dan gigitan nyamuk bukan jalur penularan.",
+      "Kemungkinan paparan baru? Segera cari layanan kesehatan untuk membahas PEP."
+    ],
     "sections": [
       {
         "heading": "Cara HIV dapat menular",
@@ -107,8 +116,11 @@
     "readingTime": 5,
     "description": "Kenali pilihan pencegahan HIV dan diskusikan yang sesuai dengan tenaga kesehatan.",
     "illustration": "/illustrations/prevention.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "Pilihan pencegahan dapat mencakup kondom, PrEP, tes, dan alat suntik steril.",
+      "PEP perlu dimulai sesegera mungkin, paling lambat 72 jam setelah kemungkinan paparan.",
+      "Tenaga kesehatan dapat membantu memilih langkah yang sesuai."
+    ],
     "sections": [
       {
         "heading": "Pencegahan dapat disesuaikan",
@@ -141,8 +153,11 @@
     "readingTime": 4,
     "description": "Mengapa tes penting, apa itu window period, dan bagaimana mencari informasi yang tepat.",
     "illustration": "/illustrations/care.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "Tes, bukan gejala, yang dapat mengetahui status HIV.",
+      "Window period berbeda menurut jenis tes.",
+      "Tanyakan waktu tes ulang dan kerahasiaan layanan kepada tenaga kesehatan."
+    ],
     "sections": [
       {
         "heading": "Tes adalah cara mengetahui status HIV",
@@ -174,8 +189,11 @@
     "readingTime": 4,
     "description": "Gambaran umum pengobatan antiretroviral dan pentingnya dukungan tenaga kesehatan.",
     "illustration": "/illustrations/care.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "ARV mengendalikan HIV dan membantu menjaga kesehatan.",
+      "Pemilihan serta pemantauan obat dilakukan bersama tenaga kesehatan.",
+      "Jangan menghentikan atau mengubah obat tanpa arahan klinis."
+    ],
     "sections": [
       {
         "heading": "Apa itu ARV?",
@@ -207,8 +225,11 @@
     "readingTime": 5,
     "description": "Pahami perbedaan waktu penggunaan PrEP dan PEP, serta siapa yang dapat memberi saran.",
     "illustration": "/illustrations/prevention.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "PrEP dibahas sebelum kemungkinan paparan; PEP setelah kemungkinan paparan.",
+      "PEP adalah tindakan yang sensitif waktu: cari bantuan dalam 72 jam.",
+      "Tenaga kesehatan menentukan kelayakan, obat, dan tindak lanjut."
+    ],
     "sections": [
       {
         "heading": "PrEP digunakan sebelum kemungkinan paparan",
@@ -223,7 +244,7 @@
         ]
       },
       {
-        "heading": "Keduanya bukan pengganti konsultasi",
+        "heading": "Tentukan pilihan bersama tenaga kesehatan",
         "paragraphs": [
           "Jangan memulai obat berdasarkan informasi di internet. Tanyakan kepada fasilitas kesehatan mengenai kelayakan, akses, penggunaan, dan tindak lanjut yang tepat untuk kondisimu."
         ]
@@ -241,8 +262,11 @@
     "readingTime": 4,
     "description": "Kenali makna undetectable = untransmittable dan pentingnya konteks medis.",
     "illustration": "/illustrations/community.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "U=U: viral load yang tetap tidak terdeteksi dengan pengobatan berarti tidak menularkan HIV melalui hubungan seksual.",
+      "Status viral load diketahui lewat pemeriksaan dan pemantauan.",
+      "Informasi U=U tidak menghapus hak seseorang atas privasi."
+    ],
     "sections": [
       {
         "heading": "Undetectable = Untransmittable",
@@ -275,8 +299,11 @@
     "readingTime": 4,
     "description": "Gambaran umum pencegahan penularan HIV dari orang tua ke bayi melalui dukungan layanan kesehatan.",
     "illustration": "/illustrations/care.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "HIV dapat ditularkan selama kehamilan, persalinan, atau menyusui.",
+      "Pemeriksaan dan perawatan yang sesuai dapat sangat mengurangi risiko.",
+      "Rencana perawatan perlu dibuat bersama tenaga kesehatan."
+    ],
     "sections": [
       {
         "heading": "Dukungan kesehatan dapat mengurangi risiko",
@@ -308,8 +335,11 @@
     "readingTime": 3,
     "description": "Bantu menciptakan lingkungan yang aman dengan empati, privasi, dan informasi yang benar.",
     "illustration": "/illustrations/community.svg",
-    "lastReviewed": "Belum ditinjau",
-    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "keyPoints": [
+      "Dengarkan dan tanyakan dukungan yang diinginkan.",
+      "Jangan menyebarkan informasi kesehatan seseorang tanpa persetujuan.",
+      "Gunakan bahasa yang menghormati dan tidak menyalahkan."
+    ],
     "sections": [
       {
         "heading": "Mulai dengan mendengarkan",
