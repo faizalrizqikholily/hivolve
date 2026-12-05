@@ -1,42 +1,120 @@
 [
   {
-    "question": "Apakah HIV menular melalui pelukan atau berbagi makanan?",
-    "answer": "Tidak. HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk."
+    "question": "Apakah HIV menular lewat pelukan atau berbagi makanan?",
+    "answer": "Tidak. Pelukan, bersalaman, berbagi makanan atau toilet, batuk, dan gigitan nyamuk bukan jalur penularan HIV.",
+    "category": "Penularan",
+    "relatedSlug": "cara-penularan",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "question": "Bagaimana HIV dapat menular?",
-    "answer": "HIV dapat ditularkan melalui cairan tubuh tertentu ketika virus masuk ke tubuh orang lain, misalnya melalui hubungan seksual tanpa metode pencegahan, berbagi alat suntik, atau dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Situasi tiap orang berbeda."
+    "answer": "HIV menular ketika cairan tubuh tertentu—seperti darah, semen, cairan vagina atau rektal, dan ASI—masuk ke tubuh orang lain. Jalurnya meliputi hubungan seksual tanpa pencegahan, berbagi alat suntik, atau dari orang tua ke bayi.",
+    "category": "Penularan",
+    "relatedSlug": "cara-penularan",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
-    "question": "Apakah HIV sama dengan AIDS?",
-    "answer": "Tidak. HIV adalah virus, sedangkan AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Perawatan dapat membantu mencegah perkembangan HIV."
+    "question": "Apa bedanya HIV dan AIDS?",
+    "answer": "HIV adalah virus; AIDS adalah tahap lanjut infeksi HIV yang tidak ditangani. Diagnosis HIV tidak berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah perkembangannya.",
+    "category": "Dasar HIV",
+    "relatedSlug": "hiv-dan-aids",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
-    "question": "Kapan saya harus mencari PEP?",
-    "answer": "Jika merasa mungkin baru terpapar HIV, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan."
+    "question": "Apa beda PrEP dan PEP?",
+    "answer": "PrEP dibahas sebelum kemungkinan paparan. PEP adalah obat darurat setelah kemungkinan paparan dan perlu dimulai secepatnya, paling lambat 72 jam. Tenaga kesehatan membantu menilai pilihan dan tindak lanjut.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-dan-pep",
+    "references": [
+      { "label": "CDC — PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" },
+      { "label": "CDC — PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+    ]
   },
   {
-    "question": "Apa perbedaan PrEP dan PEP?",
-    "answer": "PrEP adalah pilihan obat pencegahan sebelum kemungkinan paparan bagi orang yang dapat memperoleh manfaat darinya. PEP adalah obat darurat setelah kemungkinan paparan dan harus dimulai dalam waktu 72 jam. Tenaga kesehatan dapat membantu menilai pilihan yang sesuai."
+    "question": "Baru mengalami kemungkinan paparan—apa yang harus dilakukan?",
+    "answer": "Segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Jangan menunggu gejala atau balasan online.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-dan-pep",
+    "references": [
+      { "label": "CDC — PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+    ]
   },
   {
     "question": "Bisakah gejala memastikan status HIV?",
-    "answer": "Tidak. Gejala saja tidak dapat memastikan status HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahuinya."
+    "answer": "Tidak. Gejala saja tidak dapat memastikan status HIV. Tes adalah cara untuk mengetahuinya; tanyakan tenaga kesehatan kapan tes atau tes ulang sesuai dengan jenis tes dan waktunya.",
+    "category": "Tes",
+    "relatedSlug": "tes-hiv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "question": "Apa itu ARV?",
-    "answer": "ARV adalah terapi antiretroviral yang digunakan untuk mengendalikan HIV. Jenis pengobatan dan pemantauan perlu dibahas dengan tenaga kesehatan."
+    "answer": "ARV adalah obat antiretroviral untuk mengendalikan HIV. Pengobatan dan pemantauan dibahas bersama tenaga kesehatan; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
+    "category": "Perawatan",
+    "relatedSlug": "pengobatan-arv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
     "question": "Apa arti U=U?",
-    "answer": "U=U berarti undetectable = untransmittable. Orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual. Tenaga kesehatan membantu memantau viral load."
+    "answer": "U=U berarti viral load yang tetap tidak terdeteksi dengan pengobatan tidak menularkan HIV melalui hubungan seksual. Tenaga kesehatan memantau viral load dan menjelaskan hasilnya.",
+    "category": "Perawatan",
+    "relatedSlug": "u-equals-u",
+    "references": [
+      { "label": "CDC — HIV Treatment as Prevention", "url": "https://www.cdc.gov/hiv/risk/art/index.html" }
+    ]
   },
   {
-    "question": "Apakah HIV dapat menular melalui gigitan nyamuk?",
-    "answer": "Tidak. HIV tidak menular melalui gigitan nyamuk."
+    "question": "Apakah HIV bisa disembuhkan?",
+    "answer": "Saat ini ARV dapat mengendalikan HIV, tetapi bukan obat yang menghilangkan HIV dari tubuh. Dengan perawatan berkelanjutan, orang dengan HIV dapat menjaga kesehatannya.",
+    "category": "Perawatan",
+    "relatedSlug": "pengobatan-arv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   },
   {
-    "question": "Dapatkah perawatan membantu mencegah penularan HIV ke bayi?",
-    "answer": "Pemeriksaan, pengobatan, dan perawatan yang sesuai dapat sangat mengurangi risiko penularan HIV dari orang tua ke bayi. Rencana perawatan perlu dibahas dengan tenaga kesehatan."
+    "question": "Apa langkah berikutnya setelah hasil tes positif?",
+    "answer": "Hubungi tenaga kesehatan untuk konfirmasi sesuai prosedur dan membahas perawatan. ARV tersedia untuk mengendalikan HIV. Kamu berhak mendapat layanan yang menjaga privasi dan menghormati pilihanmu.",
+    "category": "Tes",
+    "relatedSlug": "tes-hiv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "question": "Apakah PrEP melindungi dari infeksi menular seksual lain?",
+    "answer": "Tidak. PrEP mencegah HIV, tetapi tidak mencegah infeksi menular seksual lain atau kehamilan. Tenaga kesehatan dapat menjelaskan pilihan pencegahan yang sesuai.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-dan-pep",
+    "references": [
+      { "label": "CDC — PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" }
+    ]
+  },
+  {
+    "question": "Bisakah HIV menular melalui gigitan nyamuk?",
+    "answer": "Tidak. HIV tidak menular melalui gigitan nyamuk.",
+    "category": "Penularan",
+    "relatedSlug": "cara-penularan",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "question": "Bisakah perawatan mengurangi risiko HIV ditularkan ke bayi?",
+    "answer": "Ya. Pemeriksaan dan perawatan yang sesuai dapat sangat mengurangi risiko penularan selama kehamilan, persalinan, atau menyusui. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
+    "category": "Perawatan",
+    "relatedSlug": "hiv-dan-kehamilan",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
   }
 ]
