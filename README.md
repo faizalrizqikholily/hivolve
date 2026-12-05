@@ -16,14 +16,14 @@ Buka `http://localhost:3000`.
 - Halaman edukasi HIV, artikel, FAQ, Akses Muda, kampanye, Wall of Support, dan privasi.
 - Tema terang/gelap/sistem yang mengikuti pilihan tersimpan di browser.
 - Kuis mitos atau fakta; skor hanya berada di memori browser.
-- Penjelajah data World Bank untuk indikator `SH.DYN.AIDS.ZS`, dengan sumber, waktu pengambilan, penanganan data kosong/error, dan tabel aksesibel.
-- Tanya HIVOLVE menggunakan jawaban edukasi yang dikurasi. Ini bukan model AI generatif; jangan menganggap jawaban sebagai diagnosis atau saran perawatan personal.
+- Dashboard WHO Global Health Observatory dengan lima indikator HIV, tren, rentang estimasi, dan pilihan wilayah.
+- Tanya HIVOLVE memakai jawaban edukasi kurasi dan pencocokan intent; bukan model generatif.
 
-## Sumber dan tinjauan kesehatan
+## Sumber informasi
 
-Materi edukasi dan kuis merujuk ke [WHO — HIV and AIDS](https://www.who.int/news-room/fact-sheets/detail/hiv-aids). Angka pada halaman data diambil dari [World Bank Indicators API](https://data.worldbank.org/indicator/SH.DYN.AIDS.ZS) dan tidak dibuat atau diinterpolasi oleh aplikasi.
+Artikel, FAQ, dan kuis merujuk ke sumber seperti [WHO — HIV and AIDS](https://www.who.int/news-room/fact-sheets/detail/hiv-aids) dan [CDC — HIV prevention](https://www.cdc.gov/hiv/prevention/). Angka pada dashboard diambil langsung dari [WHO Global Health Observatory](https://www.who.int/data/gho); aplikasi menampilkan tahun, definisi, dan rentang estimasi bila tersedia.
 
-Konten dan data dalam prototipe ini tetap perlu ditinjau tenaga kesehatan sebelum dipublikasikan. Untuk kemungkinan paparan HIV, cari pertolongan medis sesegera mungkin untuk membahas PEP; PEP perlu dimulai tidak lebih dari 72 jam setelah kemungkinan paparan.
+Jika terjadi kemungkinan paparan HIV, hubungi layanan kesehatan sesegera mungkin untuk membahas PEP. PEP perlu dimulai dalam 72 jam.
 
 ## Build dan deploy
 
