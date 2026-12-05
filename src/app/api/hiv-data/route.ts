@@ -1,57 +1,120 @@
 import { NextResponse } from "next/server";
+import { z } from "zod";
+import {
+  hivAreas,
+  hivIndicatorDefinitions,
+  whoGhoApiUrl,
+  whoGhoSourceUrl,
+  type HivAreaCode,
+  type HivDataPoint,
+  type HivIndicatorDefinition,
+  type HivIndicatorSeries,
+} from "../../../lib/hiv-data";
 
-const countries = {
-  IDN: "Indonesia",
-  WLD: "Dunia",
-} as const;
+const numberLikeSchema = z.union([z.number(), z.string()]);
+const ghoResponseSchema = z.object({
+  value: z.array(z.object({
+    TimeDim: numberLikeSchema,
+    NumericValue: numberLikeSchema.nullable(),
+    Low: numberLikeSchema.nullable().optional(),
+    High: numberLikeSchema.nullable().optional(),
+  }).passthrough()),
+});
 
-export async function GET(request: Request) {
-  const country = new URL(request.url).searchParams.get("country") ?? "IDN";
-  if (!(country in countries)) {
-    return NextResponse.json({ error: "Negara atau wilayah tidak didukung." }, { status: 400 });
-  }
+function toFiniteNumber(value: number | string | null | undefined): number | null {
+  if (value === null || value === undefined) return null;
+  const parsed = typeof value === "number" ? value : Number(value);
+  return Number.isFinite(parsed) ? parsed : null;
+}
 
-  const sourceUrl = `https://api.worldbank.org/v2/country/${country}/indicator/SH.DYN.AIDS.ZS?format=json&per_page=100`;
+function toDataPoints(records: z.infer<typeof ghoResponseSchema>["value"]): HivDataPoint[] {
+  return records
+    .map((record) => {
+      const year = toFiniteNumber(record.TimeDim);
+      const value = toFiniteNumber(record.NumericValue);
+      if (year === null || value === null || !Number.isInteger(year)) return null;
+      return {
+        year,
+        value,
+        low: toFiniteNumber(record.Low),
+        high: toFiniteNumber(record.High),
+      };
+    })
+    .filter((point): point is HivDataPoint => point !== null)
+    .sort((a, b) => a.year - b.year);
+}
+
+async function loadIndicator(
+  area: HivAreaCode,
+  definition: HivIndicatorDefinition,
+): Promise<HivIndicatorSeries> {
+  const url = new URL(`${whoGhoApiUrl}/${definition.code}`);
+  url.searchParams.set("$filter", `SpatialDim eq '${area}'`);
+
   let response: Response;
   try {
-    response = await fetch(sourceUrl, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(10000) });
+    response = await fetch(url, {
+      next: { revalidate: 86400 },
+      signal: AbortSignal.timeout(12000),
+    });
   } catch (reason) {
-    if (reason instanceof Error && reason.name === "TimeoutError") {
-      return NextResponse.json({ error: "Sumber data terlalu lama merespons. Coba lagi nanti." }, { status: 504 });
-    }
-    return NextResponse.json({ error: "Sumber data tidak dapat dijangkau. Coba lagi nanti." }, { status: 502 });
+    const message = reason instanceof Error && reason.name === "TimeoutError"
+      ? "WHO GHO terlalu lama merespons."
+      : "WHO GHO tidak dapat dijangkau.";
+    return { ...definition, values: [], error: message };
   }
+
   if (!response.ok) {
-    return NextResponse.json({ error: `Sumber data merespons dengan status ${response.status}.` }, { status: 502 });
+    return {
+      ...definition,
+      values: [],
+      error: `WHO GHO merespons dengan status ${response.status}.`,
+    };
   }
 
   let payload: unknown;
   try {
     payload = await response.json();
   } catch {
-    return NextResponse.json({ error: "Format data dari sumber tidak dapat dibaca." }, { status: 502 });
-  }
-  if (!Array.isArray(payload) || !Array.isArray(payload[1])) {
-    return NextResponse.json({ error: "Sumber belum menyediakan data untuk indikator ini." }, { status: 502 });
+    return { ...definition, values: [], error: "Respons WHO GHO bukan JSON yang valid." };
   }
 
-  const values = payload[1]
-    .filter((record: unknown): record is { date: string; value: number } =>
-      typeof record === "object" && record !== null &&
-      "date" in record && typeof record.date === "string" &&
-      "value" in record && typeof record.value === "number")
-    .map((record) => ({ year: Number(record.date), value: record.value }))
-    .filter((record: { year: number; value: number }) => Number.isInteger(record.year))
-    .sort((a: { year: number }, b: { year: number }) => a.year - b.year);
+  const parsed = ghoResponseSchema.safeParse(payload);
+  if (!parsed.success) {
+    return { ...definition, values: [], error: "Format indikator dari WHO GHO berubah." };
+  }
+
+  return { ...definition, values: toDataPoints(parsed.data.value) };
+}
+
+export async function GET(request: Request) {
+  const requestedArea = new URL(request.url).searchParams.get("country") ?? "IDN";
+  const area = Object.keys(hivAreas).find((key): key is HivAreaCode => key === requestedArea);
+  if (!area) {
+    return NextResponse.json({ error: "Wilayah yang dipilih belum didukung." }, { status: 400 });
+  }
+
+  const indicators = await Promise.all(
+    hivIndicatorDefinitions.map((definition) => loadIndicator(area, definition)),
+  );
+  const warnings = indicators.flatMap((indicator) =>
+    indicator.error ? [`${indicator.title}: ${indicator.error}`] : [],
+  );
+
+  if (indicators.every((indicator) => indicator.error)) {
+    return NextResponse.json({
+      error: "Data HIV dari WHO GHO belum dapat dimuat.",
+      details: warnings,
+    }, { status: 502 });
+  }
 
   return NextResponse.json({
-    country,
-    countryName: countries[country as keyof typeof countries],
-    indicator: "HIV prevalence among adults ages 15–49 (% of population ages 15–49)",
-    indicatorCode: "SH.DYN.AIDS.ZS",
-    source: "World Bank — World Development Indicators",
-    sourceUrl: "https://data.worldbank.org/indicator/SH.DYN.AIDS.ZS",
+    country: area,
+    countryName: hivAreas[area],
+    source: "World Health Organization — Global Health Observatory",
+    sourceUrl: whoGhoSourceUrl,
     retrievedAt: new Date().toISOString(),
-    values,
+    indicators,
+    warnings,
   });
 }
