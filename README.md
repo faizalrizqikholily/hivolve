@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HIVOLVE
 
-## Getting Started
+HIVOLVE adalah prototipe platform edukasi HIV berbahasa Indonesia yang menyajikan informasi dengan empati, sumber yang jelas, dan tanpa meminta informasi kesehatan pribadi.
 
-First, run the development server:
+## Menjalankan secara lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Fitur prototipe
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Halaman edukasi HIV, artikel, FAQ, Akses Muda, kampanye, Wall of Support, dan privasi.
+- Tema terang/gelap/sistem yang mengikuti pilihan tersimpan di browser.
+- Kuis mitos atau fakta; skor hanya berada di memori browser.
+- Penjelajah data World Bank untuk indikator `SH.DYN.AIDS.ZS`, dengan sumber, waktu pengambilan, penanganan data kosong/error, dan tabel aksesibel.
+- Tanya HIVOLVE menggunakan jawaban edukasi yang dikurasi. Ini bukan model AI generatif; jangan menganggap jawaban sebagai diagnosis atau saran perawatan personal.
 
-## Learn More
+## Sumber dan tinjauan kesehatan
 
-To learn more about Next.js, take a look at the following resources:
+Materi edukasi dan kuis merujuk ke [WHO — HIV and AIDS](https://www.who.int/news-room/fact-sheets/detail/hiv-aids). Angka pada halaman data diambil dari [World Bank Indicators API](https://data.worldbank.org/indicator/SH.DYN.AIDS.ZS) dan tidak dibuat atau diinterpolasi oleh aplikasi.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Konten dan data dalam prototipe ini tetap perlu ditinjau tenaga kesehatan sebelum dipublikasikan. Untuk kemungkinan paparan HIV, cari pertolongan medis sesegera mungkin untuk membahas PEP; PEP perlu dimulai tidak lebih dari 72 jam setelah kemungkinan paparan.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Build dan deploy
 
-## Deploy on Vercel
+```bash
+npm run lint
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Konfigurasi Netlify menggunakan build `npm run build` dan Node.js 22. Integrasi Next.js Netlify menangani routing aplikasi. Setel `NEXT_PUBLIC_SITE_URL` ke origin domain produksi untuk sitemap; bila tidak ada, Netlify `URL` digunakan. Tidak ada database atau secret provider yang dibutuhkan oleh prototipe ini.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Struktur konten
+
+Copy dan data editable berada dalam `content/`. `src/lib/content.ts` memvalidasi JSON menggunakan Zod ketika konten dimuat.
