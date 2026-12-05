@@ -1,12 +1,14 @@
 [
   {
     "id": "q1",
-    "question": "HIV dapat menular melalui berpelukan.",
+    "question": "HIV menular lewat pelukan.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Mitos",
     "explanation": "HIV tidak menular melalui kontak sehari-hari seperti berpelukan, bersalaman, atau berbagi makanan.",
     "category": "Penularan",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "cara-penularan"
   },
   {
     "id": "q2",
@@ -15,7 +17,9 @@
     "correctAnswer": "Mitos",
     "explanation": "HIV adalah virus. AIDS adalah tahap lanjut dari infeksi HIV yang tidak diobati.",
     "category": "Dasar HIV",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "hiv-dan-aids"
   },
   {
     "id": "q3",
@@ -24,7 +28,9 @@
     "correctAnswer": "Fakta",
     "explanation": "Gejala tidak bisa memastikan status HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat.",
     "category": "Tes",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "tes-hiv"
   },
   {
     "id": "q4",
@@ -33,7 +39,9 @@
     "correctAnswer": "Mitos",
     "explanation": "HIV tidak menyebar melalui berbagi makanan, peralatan makan, toilet, atau sentuhan biasa.",
     "category": "Penularan",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "cara-penularan"
   },
   {
     "id": "q5",
@@ -42,7 +50,9 @@
     "correctAnswer": "Fakta",
     "explanation": "PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Segera hubungi layanan kesehatan.",
     "category": "Pencegahan",
-    "source": "CDC — Preventing HIV with PEP"
+    "source": "CDC — Preventing HIV with PEP",
+    "sourceUrl": "https://www.cdc.gov/hiv/prevention/pep.html",
+    "relatedSlug": "prep-dan-pep"
   },
   {
     "id": "q6",
@@ -51,7 +61,9 @@
     "correctAnswer": "Fakta",
     "explanation": "Terapi ARV membantu mengendalikan HIV. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
     "category": "Perawatan",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "pengobatan-arv"
   },
   {
     "id": "q7",
@@ -60,16 +72,20 @@
     "correctAnswer": "Mitos",
     "explanation": "HIV tidak menular melalui gigitan nyamuk.",
     "category": "Penularan",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "cara-penularan"
   },
   {
     "id": "q8",
-    "question": "Seseorang dapat memastikan status HIV hanya dengan melihat gejalanya.",
+    "question": "Hasil tes HIV selalu langsung akurat setelah paparan.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Mitos",
-    "explanation": "Gejala tidak dapat memastikan status HIV. Pemeriksaan oleh layanan kesehatan diperlukan.",
+    "explanation": "Setiap jenis tes memiliki window period yang berbeda. Tanyakan tenaga kesehatan kapan waktu tes dan tes ulang yang sesuai.",
     "category": "Tes",
-    "source": "WHO — HIV and AIDS"
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "tes-hiv"
   },
   {
     "id": "q9",
@@ -78,7 +94,9 @@
     "correctAnswer": "Fakta",
     "explanation": "PrEP dapat menjadi pilihan bagi orang yang dapat memperoleh manfaat darinya. Tenaga kesehatan membantu menilai kebutuhan dan pemantauan.",
     "category": "Pencegahan",
-    "source": "CDC — Preventing HIV with PrEP"
+    "source": "CDC — Preventing HIV with PrEP",
+    "sourceUrl": "https://www.cdc.gov/hiv/prevention/prep.html",
+    "relatedSlug": "prep-dan-pep"
   },
   {
     "id": "q10",
@@ -87,6 +105,30 @@
     "correctAnswer": "Fakta",
     "explanation": "Bukti ilmiah menunjukkan orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual.",
     "category": "Perawatan & relasi",
-    "source": "CDC — HIV Treatment as Prevention"
+    "source": "CDC — HIV Treatment as Prevention",
+    "sourceUrl": "https://www.cdc.gov/hiv/risk/art/index.html",
+    "relatedSlug": "u-equals-u"
+  },
+  {
+    "id": "q11",
+    "question": "PrEP digunakan setelah kemungkinan paparan HIV.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "PrEP dibahas sebelum kemungkinan paparan. Setelah kemungkinan paparan, segera hubungi layanan kesehatan untuk membahas PEP.",
+    "category": "Pencegahan",
+    "source": "CDC — Preventing HIV with PrEP and PEP",
+    "sourceUrl": "https://www.cdc.gov/hiv/prevention/pep.html",
+    "relatedSlug": "prep-dan-pep"
+  },
+  {
+    "id": "q12",
+    "question": "ARV mengendalikan HIV, tetapi pengobatan tetap perlu dipantau tenaga kesehatan.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Fakta",
+    "explanation": "ARV membantu mengendalikan HIV. Tenaga kesehatan memantau pengobatan; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
+    "category": "Perawatan",
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "pengobatan-arv"
   }
 ]
