@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "apa-itu-hiv",
+    "title": "Apa itu HIV?",
+    "category": "Dasar HIV",
+    "readingTime": 3,
+    "description": "Mengenal HIV, bagaimana virus ini bekerja, dan mengapa informasi yang tepat itu penting.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "Mengenal HIV", "paragraphs": ["HIV adalah singkatan dari human immunodeficiency virus. Virus ini menyerang sistem kekebalan tubuh, terutama sel CD4 yang membantu tubuh melawan infeksi.", "Dengan pengobatan antiretroviral (ARV) yang tepat, orang dengan HIV dapat menjaga kesehatannya dan menjalani kehidupan yang produktif."] },
+      { "heading": "HIV tidak sama dengan AIDS", "paragraphs": ["AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Diagnosis HIV bukan berarti seseorang pasti mengalami AIDS. Pengobatan dapat mencegah HIV berkembang ke tahap tersebut."] },
+      { "heading": "Informasi membantu mengurangi stigma", "paragraphs": ["HIV tidak menular melalui kontak sehari-hari seperti berpelukan, berbagi makanan, atau berjabat tangan. Gunakan sumber kesehatan tepercaya untuk memahami cara penularan dan pencegahannya."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  },
+  {
+    "slug": "hiv-dan-aids",
+    "title": "HIV dan AIDS: apa bedanya?",
+    "category": "Dasar HIV",
+    "readingTime": 4,
+    "description": "Memahami perbedaan antara virus HIV dan kondisi AIDS dengan bahasa sederhana.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "HIV adalah virus", "paragraphs": ["HIV menyerang sistem kekebalan tubuh. Seseorang dapat hidup dengan HIV tanpa mengalami AIDS, terutama dengan diagnosis dan pengobatan yang tepat."] },
+      { "heading": "AIDS adalah tahap lanjut", "paragraphs": ["AIDS adalah kondisi yang dapat terjadi bila HIV tidak ditangani dan sistem kekebalan tubuh menjadi sangat lemah. Perawatan medis dapat membantu mencegah perkembangan ini."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  },
+  {
+    "slug": "cara-penularan",
+    "title": "Bagaimana HIV menular?",
+    "category": "Penularan",
+    "readingTime": 4,
+    "description": "Kenali cara penularan HIV dan bedakan fakta dari anggapan yang keliru.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "Cara HIV dapat menular", "paragraphs": ["HIV dapat ditularkan melalui cairan tubuh tertentu, terutama melalui hubungan seksual tanpa perlindungan, berbagi alat suntik, serta dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Situasi setiap orang berbeda; tenaga kesehatan dapat memberi informasi yang sesuai."] },
+      { "heading": "Kontak sehari-hari tidak menularkan HIV", "paragraphs": ["HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  },
+  {
+    "slug": "pencegahan",
+    "title": "Pilihan untuk mencegah HIV",
+    "category": "Pencegahan",
+    "readingTime": 5,
+    "description": "Pelajari pilihan pencegahan HIV, termasuk PrEP, PEP, kondom, dan tes.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "Pencegahan yang sesuai untukmu", "paragraphs": ["Pilihan pencegahan termasuk menggunakan kondom, tidak berbagi alat suntik, melakukan tes, serta berkonsultasi dengan tenaga kesehatan tentang PrEP. Pilihan yang tepat bergantung pada kebutuhan dan kondisi tiap orang."] },
+      { "heading": "PEP perlu ditangani segera", "paragraphs": ["Jika merasa mungkin baru terpapar HIV, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Jangan menunda mencari pertolongan."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  },
+  {
+    "slug": "tes-hiv",
+    "title": "Tentang tes HIV",
+    "category": "Tes & perawatan",
+    "readingTime": 4,
+    "description": "Mengapa tes penting, apa itu window period, dan ke mana mencari informasi.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "Tes adalah satu-satunya cara mengetahui status HIV", "paragraphs": ["Gejala tidak dapat memastikan apakah seseorang memiliki HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV secara akurat dan menjaga privasi."] },
+      { "heading": "Window period", "paragraphs": ["Setiap jenis tes memiliki window period, yaitu waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV dengan akurat. Tanyakan kepada tenaga kesehatan kapan perlu tes dan apakah tes ulang dibutuhkan."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  },
+  {
+    "slug": "pengobatan-arv",
+    "title": "Mengenal pengobatan ARV",
+    "category": "Tes & perawatan",
+    "readingTime": 4,
+    "description": "Gambaran umum pengobatan antiretroviral dan pentingnya dukungan tenaga kesehatan.",
+    "lastReviewed": "Belum ditinjau",
+    "reviewStatus": "Perlu tinjauan tenaga kesehatan sebelum publikasi",
+    "sections": [
+      { "heading": "Apa itu ARV?", "paragraphs": ["Terapi antiretroviral (ARV) menggunakan obat untuk mengendalikan HIV. Pengobatan membantu orang dengan HIV menjaga kesehatan dan mengurangi jumlah virus di dalam tubuh."] },
+      { "heading": "Pengobatan bersifat personal", "paragraphs": ["Jenis obat dan keputusan perawatan perlu dibahas dengan tenaga kesehatan. Jangan memulai, menghentikan, atau mengubah pengobatan berdasarkan informasi umum di situs ini."] }
+    ],
+    "references": [{ "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }]
+  }
+]
