@@ -1,5 +1,4 @@
 import { getStore } from "@netlify/blobs";
-import { createHash, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 
 export const supportMessageSchema = z.object({
@@ -12,25 +11,14 @@ export const supportMessageSchema = z.object({
 export type CommunitySupportMessage = z.infer<typeof supportMessageSchema>;
 
 export function getSupportStore() {
-  return getStore("hivolve-support", { region: "ap-southeast-1" });
+  return getStore("hivolve-support", { region: "ap-southeast-1", consistency: "strong" });
 }
 
-export function isModeratorRequest(request: Request) {
-  const expectedToken = process.env.SUPPORT_MODERATION_TOKEN;
-  const authorization = request.headers.get("authorization");
-  if (!expectedToken || !authorization?.startsWith("Bearer ")) return false;
-
-  const submittedToken = authorization.slice("Bearer ".length);
-  const expectedHash = createHash("sha256").update(expectedToken).digest();
-  const submittedHash = createHash("sha256").update(submittedToken).digest();
-  return timingSafeEqual(expectedHash, submittedHash);
-}
-
-export async function listSupportMessages(prefix: "approved/" | "pending/") {
+export async function listSupportMessages() {
   const store = getSupportStore();
   const keys: string[] = [];
 
-  for await (const page of store.list({ prefix, paginate: true })) {
+  for await (const page of store.list({ prefix: "approved/", paginate: true })) {
     keys.push(...page.blobs.map((blob) => blob.key));
   }
 

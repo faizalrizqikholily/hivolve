@@ -273,6 +273,7 @@ button { color: inherit; }
 .support-wall-intro { display: flex; align-items: center; gap: 15px; max-width: 660px; margin-bottom: 25px; color: var(--muted); font-size: 12px; }
 .support-wall-intro > span { color: var(--primary); font-size: 35px; }
 .support-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.support-empty { grid-column: 1 / -1; margin: 0; padding: 22px; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); font-size: 12px; text-align: center; }
 .support-quote { min-height: 188px; margin: 0; padding: 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
 .quote-1 { background: var(--pink); border-color: transparent; }
 .quote-2 { background: #e9f0eb; border-color: transparent; }

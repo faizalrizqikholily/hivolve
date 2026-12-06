@@ -27,8 +27,8 @@ const sources = {
     url: "https://www.cdc.gov/hiv/prevention/prep.html",
   },
   uu: {
-    label: "CDC — HIV Treatment as Prevention",
-    url: "https://www.cdc.gov/hiv/risk/art/index.html",
+    label: "CDC — Treating HIV",
+    url: "https://www.cdc.gov/hiv/treatment/index.html",
   },
 };
 

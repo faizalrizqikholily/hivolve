@@ -34,7 +34,7 @@ npm run build
 
 Konfigurasi Netlify menggunakan build `npm run build` dan Node.js 22. Integrasi Next.js Netlify menangani routing aplikasi. Setel `NEXT_PUBLIC_SITE_URL` ke origin domain produksi untuk sitemap; bila tidak ada, Netlify `URL` digunakan.
 
-Wall of Support menyimpan kiriman dan pesan yang disetujui di Netlify Blobs (penyimpanan key-value persisten, bukan database relasional). Pesan baru tidak tampil sampai disetujui moderator. Tambahkan `SUPPORT_MODERATION_TOKEN` sebagai environment variable rahasia di pengaturan Netlify untuk membuka `/moderate-support`; jangan gunakan awalan `NEXT_PUBLIC_` atau memasukkan token ke source control. Gunakan token acak yang panjang dan bagikan hanya kepada moderator. Untuk pengujian lokal, jalankan aplikasi melalui Netlify Dev agar Netlify Blobs tersedia; `next dev` biasa tidak menyediakan storage Netlify.
+Wall of Support menyimpan kiriman anonim di Netlify Blobs (penyimpanan key-value persisten, bukan database relasional) dan langsung menampilkannya kepada semua pengunjung. Untuk pengujian lokal, jalankan aplikasi melalui Netlify Dev agar Netlify Blobs tersedia; `next dev` biasa tidak menyediakan storage Netlify.
 
 Kirimkan hanya dukungan anonim. Jangan memasukkan informasi kontak, status HIV, hasil tes, atau rincian kesehatan pribadi.
 

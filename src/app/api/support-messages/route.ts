@@ -11,7 +11,7 @@ const privateInformationPattern = /(?:\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b|\b(?:\+?62
 
 export async function GET() {
   try {
-    const messages = await listSupportMessages("approved/");
+    const messages = await listSupportMessages();
     return NextResponse.json({ messages }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) {
     console.error("Unable to read public support messages.", error);
@@ -46,10 +46,10 @@ export async function POST(request: Request) {
   });
 
   try {
-    await getSupportStore().setJSON(`pending/${message.id}`, message, { onlyIfNew: true });
-    return NextResponse.json({ submitted: true, message: "Pesan terkirim dan menunggu moderasi." }, { status: 201 });
+    await getSupportStore().setJSON(`approved/${message.id}`, message, { onlyIfNew: true });
+    return NextResponse.json({ submitted: true, entry: message }, { status: 201 });
   } catch (error) {
-    console.error("Unable to store a pending support message.", error);
+    console.error("Unable to publish a support message.", error);
     return NextResponse.json({ error: "Pesan belum dapat disimpan. Coba lagi nanti." }, { status: 503 });
   }
 }
