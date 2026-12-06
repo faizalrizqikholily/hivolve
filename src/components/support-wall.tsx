@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 
 type SupportMessage = { id: string; message: string; author: string; createdAt?: string };
@@ -18,8 +18,18 @@ export default function SupportWall() {
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
+  const [messagesError, setMessagesError] = useState("");
   const [loading, setLoading] = useState(false);
   const [messagesLoaded, setMessagesLoaded] = useState(false);
+  const [formOpen, setFormOpen] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (formOpen && !dialog.open) dialog.showModal();
+    else if (!formOpen && dialog.open) dialog.close();
+  }, [formOpen]);
 
   useEffect(() => {
     let active = true;
@@ -34,7 +44,7 @@ export default function SupportWall() {
         }
       })
       .catch(() => {
-        if (active) setError("Pesan komunitas terbaru belum dapat dimuat.");
+        if (active) setMessagesError("Pesan komunitas terbaru belum dapat dimuat.");
       })
       .finally(() => {
         if (active) setMessagesLoaded(true);
@@ -70,6 +80,7 @@ export default function SupportWall() {
       setMessage("");
       setConsent(false);
       setStatus("Terima kasih. Pesanmu sekarang tampil di Wall of Support.");
+      setFormOpen(false);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Pesan belum dapat dikirim.");
     } finally {
@@ -79,21 +90,63 @@ export default function SupportWall() {
 
   return (
     <>
-      <form className="support-submit-form" onSubmit={submitMessage}>
-        <label htmlFor="support-message">Tulis pesan dukungan anonim</label>
-        <textarea id="support-message" value={message} onChange={(event) => setMessage(event.target.value)} maxLength={280} required rows={3} placeholder="Contoh: Kamu layak didengar dan dihargai." />
-        <small>{message.length}/280 karakter. Jangan tulis nama, status HIV, kontak, atau detail pribadi siapa pun.</small>
-        <label className="support-consent"><input type="checkbox" checked={consent} onChange={(event) => setConsent(event.target.checked)} required /> Saya setuju pesan ini ditampilkan secara anonim dan dapat dibaca semua orang.</label>
-        <div><button className="button button-primary" type="submit" disabled={!message.trim() || !consent || loading}>{loading ? "Mengirim..." : "Kirim pesan"}</button></div>
-        {status && <p className="support-form-status" role="status">{status}</p>}
-        {error && <p className="support-form-error" role="alert">{error}</p>}
-      </form>
+      <div className="support-wall-toolbar">
+        <p>{messagesLoaded ? `${messages.length} pesan dukungan` : "Memuat pesan dukungan..."}</p>
+        <button className="button button-primary" type="button" onClick={() => {
+          setError("");
+          setStatus("");
+          setFormOpen(true);
+        }} aria-haspopup="dialog">
+          <span aria-hidden="true">+</span> Tambah pesan
+        </button>
+      </div>
+      {status && <p className="support-form-status support-wall-status" role="status">{status}</p>}
+      {messagesError && <p className="support-form-error support-wall-status" role="alert">{messagesError}</p>}
       <div className="support-grid">
         {messages.map((item, index) => <blockquote className={`support-quote quote-${index % 3}`} key={item.id}>
           <span aria-hidden="true">“</span><p>{item.message}</p><cite>— {item.author}</cite>
         </blockquote>)}
-        {messagesLoaded && messages.length === 0 && !error && <p className="support-empty">Belum ada pesan dukungan. Jadilah yang pertama mengirim.</p>}
+        {!messagesLoaded && <p className="support-empty">Memuat pesan dukungan...</p>}
+        {messagesLoaded && messages.length === 0 && !messagesError && <p className="support-empty">Belum ada pesan dukungan. Jadilah yang pertama mengirim.</p>}
       </div>
+      <dialog
+        className="support-modal"
+        ref={dialogRef}
+        aria-labelledby="support-modal-title"
+        onClose={() => setFormOpen(false)}
+        onCancel={(event) => {
+          event.preventDefault();
+          setFormOpen(false);
+        }}
+        onKeyDown={(event) => {
+          if (event.key === "Escape") {
+            event.preventDefault();
+            setFormOpen(false);
+          }
+        }}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setFormOpen(false);
+        }}
+      >
+        <form className="support-submit-form" onSubmit={submitMessage}>
+          <div className="support-modal-heading">
+            <div>
+              <p className="eyebrow">PESAN ANONIM</p>
+              <h2 id="support-modal-title">Kirim pesan dukungan</h2>
+            </div>
+            <button className="support-modal-close" type="button" onClick={() => setFormOpen(false)} aria-label="Tutup formulir">×</button>
+          </div>
+          <label htmlFor="support-message">Tulis pesan dukungan anonim</label>
+          <textarea id="support-message" value={message} onChange={(event) => setMessage(event.target.value)} maxLength={280} required rows={3} placeholder="Contoh: Kamu layak didengar dan dihargai." />
+          <small>{message.length}/280 karakter. Jangan tulis nama, status HIV, kontak, atau detail pribadi siapa pun.</small>
+          <label className="support-consent"><input type="checkbox" checked={consent} onChange={(event) => setConsent(event.target.checked)} required /> Saya setuju pesan ini ditampilkan secara anonim dan dapat dibaca semua orang.</label>
+          {error && <p className="support-form-error" role="alert">{error}</p>}
+          <div className="support-form-actions">
+            <button className="support-modal-cancel" type="button" onClick={() => setFormOpen(false)} disabled={loading}>Batal</button>
+            <button className="button button-primary" type="submit" disabled={!message.trim() || !consent || loading}>{loading ? "Mengirim..." : "Kirim pesan"}</button>
+          </div>
+        </form>
+      </dialog>
     </>
   );
 }
