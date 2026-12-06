@@ -281,6 +281,26 @@ button { color: inherit; }
 .support-quote p { margin: 4px 0 18px; font-size: 15px; line-height: 1.55; font-family: Georgia, serif; }
 .support-quote cite { color: var(--muted); font-size: 9px; font-style: normal; }
 .support-wall-intro + .support-grid + .notice-callout { max-width: 800px; }
+.support-submit-form { max-width: 680px; display: grid; gap: 10px; margin: 0 0 28px; padding: 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.support-submit-form > label:first-child, .moderation-panel label { font-size: 12px; font-weight: 750; }
+.support-submit-form textarea, .moderation-panel input { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 8px; color: var(--foreground); background: var(--background); font: inherit; font-size: 12px; }
+.support-submit-form small { color: var(--muted); font-size: 10px; }
+.support-consent { display: flex; align-items: flex-start; gap: 8px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.support-consent input { margin-top: 2px; accent-color: var(--primary); }
+.support-submit-form .button, .moderation-panel .button { min-height: 39px; font-size: 10px; }
+.support-form-status, .support-form-error { margin: 0; font-size: 11px; }
+.support-form-status { color: #34704d; }
+.support-form-error { color: var(--primary); }
+.moderation-page { max-width: 900px; min-height: 65vh; padding-top: 46px; padding-bottom: 80px; }
+.moderation-page h1 { margin: 0; font-size: clamp(26px, 5vw, 42px); }
+.moderation-page > p:not(.eyebrow) { color: var(--muted); font-size: 12px; }
+.moderation-panel { margin-top: 24px; }
+.moderation-panel > form { max-width: 480px; display: grid; gap: 10px; }
+.moderation-queue { display: grid; gap: 12px; margin-top: 20px; }
+.moderation-item { padding: 17px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.moderation-item p { margin: 0 0 8px; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.moderation-item small { color: var(--muted); font-size: 9px; }
+.moderation-item > div { display: flex; gap: 8px; margin-top: 13px; }
 .campaign-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 65px; align-items: center; }
 .campaign-poster { position: relative; min-height: 390px; padding: 29px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; border-radius: 16px; color: #fff; background: var(--primary-dark); }
 .campaign-poster:before, .campaign-poster:after { content: ""; position: absolute; width: 310px; height: 170px; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; right: -40px; top: 90px; transform: rotate(-35deg); }

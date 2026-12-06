@@ -1,15 +1,17 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { faqs } from "../../../lib/content";
 
 const requestSchema = z.object({
   message: z.string().trim().min(1).max(600),
 });
 
-const transmissionPattern = /\b(nular(?:nya|an)?|ketular(?:an)?|tertular|tular(?:nya|an|kan)?|ditularkan|menular(?:kan|nya)?|penular(?:an)?|transmisi|sebar(?:an)?|penyebaran)\b/i;
-const hivTopicPattern = /\b(hiv|aids|human immunodeficiency|prep|pep|arv|antiretroviral|tes hiv|tes|pemeriksaan|window period|gejala|status hiv|stigma|dukungan|undetectable|viral load|kehamilan|bayi|kondom|alat suntik|paparan|terpapar|pencegahan|pengobatan)\b|u\s*=\s*u/i;
-const diagnosisPattern = /\b(apakah saya|apa saya|aku|gue|saya).{0,45}\b(hiv|positif|terinfeksi|gejala|ketularan|tertular)\b|\b(gejala|simptom).{0,35}\b(hiv|positif)\b|\b(do i have|am i hiv|could i have hiv|did i catch hiv)\b/i;
-const recentExposurePattern = /\b(terpapar|paparan|barusan|baru saja|baru terjadi|dalam 72 jam|72 jam|kondom bocor|kondom lepas)\b/i;
-const everydayContactPattern = /\b(pelukan|berpelukan|memeluk|bersalaman|salaman|berbagi makanan|makan bareng|toilet|nyamuk|gigitan nyamuk|batuk|bersin)\b/i;
+const hivTopicPattern = /\b(hiv|aids|human immunodeficiency|prep|pep|arv|antiretroviral|tes hiv|tes|pemeriksaan|window period|gejala|status hiv|stigma|dukungan|undetectable|viral load|kehamilan|bayi|kondom|alat suntik|paparan|terpapar|pencegahan|pengobatan|seks|seksual|sex|condom|positif hiv|menular|nular(?:in|nya)?|ketularan|tertular|penularan|transmisi|nyebar)\b|u\s*=\s*u/i;
+const diagnosisPattern = /\b(apakah saya|apa saya|aku|gue|gw|saya).{0,80}\b(hiv|positif|terinfeksi|gejala|ketularan|tertular|kena|takut|cemas)\b|\b(gejala|simptom).{0,35}\b(hiv|positif)\b|\b(do i have|am i hiv|could i have hiv|did i catch hiv)\b/i;
+const personalExposurePattern = /\b(aku|saya|gue|gw|kami|kita).{0,80}\b(kena|tertular|ketularan|terpapar|paparan|takut|cemas|khawatir)\b|\b(habis|baru|barusan|tadi|semalam).{0,60}\b(seks|sex|berhubungan|kondom|condom|alat suntik|darah|paparan)\b/i;
+const recentExposurePattern = /\b(abis|habis|barusan|baru saja|baru terjadi|baru|tadi|semalam|kemarin|dalam 72 jam|72 jam|kondom (bocor|robek|lepas|jebol)|tanpa kondom|berbagi alat suntik|kemungkinan paparan)\b/i;
+const exposureContextPattern = /\b(hiv|seks|seksual|sex|kondom|condom|alat suntik|darah|paparan|terpapar|pep|positif)\b/i;
+const everydayContactPattern = /\b(pelukan|berpelukan|memeluk|bersalaman|salaman|berbagi makanan|makan bareng|toilet|nyamuk|gigitan nyamuk|batuk|bersin|berbagi alat makan)\b/i;
 
 const sources = {
   who: {
@@ -41,6 +43,106 @@ const relatedPages = {
   support: { title: "Cara mendukung tanpa stigma", href: "/know-hiv/dukungan-tanpa-stigma" },
 };
 
+const relatedBySlug: Record<string, (typeof relatedPages)[keyof typeof relatedPages]> = {
+  "cara-penularan": relatedPages.transmission,
+  "hiv-dan-aids": relatedPages.treatment,
+  "gejala-awal-hiv": relatedPages.testing,
+  pencegahan: relatedPages.prevention,
+  "prep-suntik": relatedPages.prepPep,
+  "prep-dan-pep": relatedPages.prepPep,
+  "tes-hiv": relatedPages.testing,
+  "tes-mandiri-hiv": relatedPages.testing,
+  "pengobatan-arv": relatedPages.treatment,
+  "u-equals-u": relatedPages.uu,
+  "hiv-dan-kehamilan": relatedPages.pregnancy,
+  "dukungan-tanpa-stigma": relatedPages.support,
+};
+
+const stopWords = new Set([
+  "apa", "apakah", "bagaimana", "gimana", "mengapa", "kenapa", "siapa", "kapan", "dimana",
+  "aku", "saya", "gue", "gw", "kamu", "dia", "ini", "itu", "yang", "dan", "atau", "di",
+  "ke", "dari", "untuk", "dengan", "pada", "dalam", "ada", "bisa", "kah", "ya", "tidak", "itu", "hiv", "aids",
+  "enggak", "nggak", "gak", "ga", "dong", "sih", "nih", "deh", "kok", "lagi", "nya",
+  "berapa", "lama", "minum", "bentuk", "saja",
+  "do", "i", "have", "does", "can", "is", "the", "a", "an", "to", "of", "my", "me",
+]);
+
+const equivalentTerms = [
+  ["menular", "nular", "nularin", "nularnya", "ketularan", "tertular", "penularan", "ditularkan", "transmisi", "nyebar"],
+  ["tes", "test", "testing", "pemeriksaan", "cek", "check", "screening"],
+  ["gejala", "simptom", "symptom", "tanda"],
+  ["obat", "arv", "antiretroviral", "pengobatan", "terapi"],
+  ["sembuh", "disembuhkan", "menyembuhkan"],
+  ["hamil", "kehamilan", "mengandung"],
+  ["kondom", "condom"],
+  ["takut", "cemas", "khawatir", "worried", "scared"],
+  ["pelukan", "berpelukan", "memeluk"],
+  ["makanan", "makan"],
+  ["pep", "peps"],
+  ["prep", "preps"],
+  ["bayi", "anak"],
+];
+
+function normalizeText(value: string) {
+  return value
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\b(gimana|gmn)\b/g, "bagaimana")
+    .replace(/\b(enggak|nggak|gak|ga|gk)\b/g, "tidak")
+    .replace(/\b(gw)\b/g, "gue")
+    .replace(/[^\p{L}\p{N}=]+/gu, " ")
+    .trim();
+}
+
+function editDistanceAtMostOne(left: string, right: string) {
+  if (Math.abs(left.length - right.length) > 1) return false;
+  let leftIndex = 0;
+  let rightIndex = 0;
+  let differences = 0;
+
+  while (leftIndex < left.length && rightIndex < right.length) {
+    if (left[leftIndex] === right[rightIndex]) {
+      leftIndex += 1;
+      rightIndex += 1;
+      continue;
+    }
+
+    differences += 1;
+    if (differences > 1) return false;
+    if (left.length > right.length) leftIndex += 1;
+    else if (right.length > left.length) rightIndex += 1;
+    else {
+      leftIndex += 1;
+      rightIndex += 1;
+    }
+  }
+
+  return differences + Number(leftIndex < left.length || rightIndex < right.length) <= 1;
+}
+
+function termsMatch(left: string, right: string) {
+  if (left === right) return true;
+  const leftGroup = equivalentTerms.find((group) => group.includes(left));
+  if (leftGroup?.includes(right)) return true;
+  return left.length >= 5 && right.length >= 5 && editDistanceAtMostOne(left, right);
+}
+
+function findFaqMatch(message: string) {
+  const queryTerms = normalizeText(message).split(" ").filter((term) => term.length > 1 && !stopWords.has(term));
+  if (queryTerms.length < 2) return undefined;
+
+  let best: { faq: (typeof faqs)[number]; score: number } | undefined;
+  for (const faq of faqs) {
+    const faqTerms = normalizeText(`${faq.question} ${faq.category}`).split(" ").filter((term) => !stopWords.has(term));
+    const matched = queryTerms.filter((term) => faqTerms.some((faqTerm) => termsMatch(term, faqTerm)));
+    const score = matched.length / queryTerms.length;
+    if (matched.length > 0 && (!best || score > best.score)) best = { faq, score };
+  }
+
+  return best && best.score >= 0.34 ? best.faq : undefined;
+}
+
 function answer(
   text: string,
   related: (typeof relatedPages)[keyof typeof relatedPages],
@@ -56,25 +158,27 @@ function answer(
   });
 }
 
-function chooseCuratedAnswer(message: string) {
-  const text = message.toLowerCase();
+function answerFromFaq(faq: (typeof faqs)[number]) {
+  const related = relatedBySlug[faq.relatedSlug] ?? relatedPages.transmission;
+  return NextResponse.json({
+    answer: faq.answer,
+    urgent: false,
+    sources: faq.references,
+    related,
+    mode: "curated",
+  });
+}
 
-  if (recentExposurePattern.test(text) && /\b(hiv|pep|paparan|terpapar|kondom|alat suntik)\b/i.test(text)) {
+function chooseCuratedAnswer(message: string, faqMatch?: (typeof faqs)[number]) {
+  const text = normalizeText(message);
+
+  if (recentExposurePattern.test(text) && exposureContextPattern.test(text)) {
     return answer(
-      "Kalau kemungkinan paparan baru terjadi, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan tidak lebih dari 72 jam setelah kemungkinan paparan. Jangan menunggu balasan chat atau munculnya gejala.",
+      "Kalau ada kemungkinan paparan HIV yang baru terjadi, segera hubungi layanan kesehatan untuk membahas PEP. PEP perlu dimulai sesegera mungkin dan paling lambat 72 jam setelah kemungkinan paparan. Jangan menunggu balasan chat atau munculnya gejala.",
       relatedPages.prepPep,
       sources.pep,
       true,
     );
-  }
-
-  if (diagnosisPattern.test(message)) {
-    return NextResponse.json({
-      answer: "Aku tidak dapat mendiagnosis HIV berdasarkan gejala atau detail pribadi. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV. Kamu tidak perlu membagikan hasil tes atau informasi pribadi di sini.",
-      sources: [sources.who],
-      related: relatedPages.testing,
-      mode: "curated",
-    });
   }
 
   if (everydayContactPattern.test(text)) {
@@ -84,11 +188,13 @@ function chooseCuratedAnswer(message: string) {
     );
   }
 
-  if (transmissionPattern.test(text)) {
-    return answer(
-      "HIV dapat menular ketika cairan tubuh tertentu—seperti darah, semen, cairan vagina atau rektal, dan ASI—masuk ke tubuh orang lain. Jalur yang dapat menimbulkan risiko meliputi hubungan seksual tanpa metode pencegahan, berbagi alat suntik, serta penularan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. HIV tidak menular lewat pelukan, berbagi makanan, atau gigitan nyamuk.",
-      relatedPages.transmission,
-    );
+  if (diagnosisPattern.test(message) || (personalExposurePattern.test(text) && exposureContextPattern.test(text))) {
+    return NextResponse.json({
+      answer: "Aku tidak dapat mendiagnosis HIV dari gejala atau detail pribadi. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV. Kamu tidak perlu membagikan hasil tes atau informasi pribadi di sini.",
+      sources: [sources.who],
+      related: relatedPages.testing,
+      mode: "curated",
+    });
   }
 
   if (/\b(u\s*=\s*u|undetectable|viral load tidak terdeteksi)\b/i.test(text)) {
@@ -106,6 +212,22 @@ function chooseCuratedAnswer(message: string) {
       sources.uu,
     );
   }
+
+  if (/\b(sembuh|disembuhkan|menyembuhkan|cure)\b/i.test(text)) {
+    return answer(
+      "Saat ini belum ada obat yang menyembuhkan HIV. Terapi ARV dapat mengendalikan HIV dan membantu orang dengan HIV menjaga kesehatannya; pengobatan dan pemantauan dibahas bersama tenaga kesehatan.",
+      relatedPages.treatment,
+    );
+  }
+
+  if (/\b(menular|nular|nularin|nularnya|ketularan|tertular|penularan|ditularkan|transmisi|nyebar)\b/i.test(text)) {
+    return answer(
+      "HIV dapat menular ketika cairan tubuh tertentu—seperti darah, semen, cairan vagina atau rektal, dan ASI—masuk ke tubuh orang lain. Jalur yang dapat menimbulkan risiko meliputi hubungan seksual tanpa metode pencegahan, berbagi alat suntik, serta penularan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. HIV tidak menular lewat pelukan, berbagi makanan, atau gigitan nyamuk.",
+      relatedPages.transmission,
+    );
+  }
+
+  if (faqMatch) return answerFromFaq(faqMatch);
 
   if (/\b(prep|pep)\b/i.test(text)) {
     return answer(
@@ -158,7 +280,7 @@ function chooseCuratedAnswer(message: string) {
   }
 
   return answer(
-    "HIV adalah virus yang menyerang sistem kekebalan tubuh. Aku bisa menjelaskan cara penularan, pencegahan, tes, pengobatan, PrEP/PEP, U=U, atau dukungan tanpa stigma. Coba tanyakan satu topik itu dengan lebih spesifik.",
+    "Aku belum yakin menangkap maksud pertanyaanmu. Aku bisa membantu tentang penularan, pencegahan, tes dan window period, PrEP/PEP, ARV, U=U, kehamilan, atau dukungan tanpa stigma. Coba ceritakan ulang secara umum—tanpa nama atau detail pribadi.",
     relatedPages.transmission,
   );
 }
@@ -177,13 +299,16 @@ export async function POST(request: Request) {
   }
 
   const message = parsed.data.message;
-  if (!hivTopicPattern.test(message) && !transmissionPattern.test(message)) {
+  const faqMatch = findFaqMatch(message);
+  const hasContext = hivTopicPattern.test(message) || exposureContextPattern.test(message) || Boolean(faqMatch);
+
+  if (!hasContext) {
     return NextResponse.json({
-      answer: "Aku adalah HIVOLVE, asisten edukasi yang hanya membahas HIV, pencegahan, pemeriksaan, pengobatan secara umum, dan pengurangan stigma. Aku belum bisa membantu pertanyaan di luar topik tersebut. Ada hal tentang HIV yang ingin kamu pelajari?",
+      answer: "Aku adalah HIVOLVE, asisten edukasi HIV dengan jawaban kurasi. Aku bisa membantu soal penularan, pencegahan, tes, pengobatan, PrEP/PEP, U=U, kehamilan, atau dukungan tanpa stigma. Kalau maksud pertanyaanmu berkaitan dengan salah satu topik itu, coba ceritakan ulang dengan bahasa sehari-hari.",
       refused: true,
       mode: "curated",
     });
   }
 
-  return chooseCuratedAnswer(message);
+  return chooseCuratedAnswer(message, faqMatch);
 }
