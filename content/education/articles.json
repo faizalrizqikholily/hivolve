@@ -8,27 +8,33 @@
     "illustration": "/illustrations/learning.svg",
     "keyPoints": [
       "HIV menyerang sistem kekebalan tubuh, terutama sel CD4.",
-      "ARV membantu mengendalikan HIV; HIV tidak otomatis berkembang menjadi AIDS.",
-      "HIV tidak menular lewat pelukan atau berbagi makanan."
+      "Belum ada obat yang menyembuhkan HIV, tetapi ARV dapat mengendalikannya sehingga orang dengan HIV bisa hidup panjang dan sehat.",
+      "HIV tidak menular lewat pelukan, ciuman, atau berbagi makanan."
     ],
     "sections": [
       {
         "heading": "Mengenal HIV",
         "paragraphs": [
-          "HIV adalah singkatan dari human immunodeficiency virus. Virus ini menyerang sistem kekebalan tubuh, terutama sel CD4 yang membantu tubuh melawan infeksi.",
+          "HIV adalah singkatan dari human immunodeficiency virus. Virus ini menyerang sistem kekebalan tubuh, terutama sel CD4 yang membantu tubuh melawan infeksi. Menurut WHO, sekitar 41,0 juta orang di dunia hidup dengan HIV pada akhir 2025.",
           "Dengan pengobatan antiretroviral (ARV) dan dukungan layanan kesehatan, orang dengan HIV dapat menjaga kesehatannya dan menjalani kehidupan yang produktif."
+        ]
+      },
+      {
+        "heading": "Dapat dikendalikan, belum dapat disembuhkan",
+        "paragraphs": [
+          "Saat ini belum ada obat yang menyembuhkan infeksi HIV. Namun, dengan akses pada pencegahan, tes, pengobatan, dan perawatan, HIV telah menjadi kondisi kesehatan kronis yang dapat dikelola."
         ]
       },
       {
         "heading": "HIV tidak sama dengan AIDS",
         "paragraphs": [
-          "AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati. Diagnosis HIV bukan berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah HIV berkembang ke tahap tersebut."
+          "AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati, dan biasanya baru terjadi setelah bertahun-tahun. Diagnosis HIV bukan berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah HIV berkembang ke tahap tersebut."
         ]
       },
       {
         "heading": "Informasi membantu mengurangi stigma",
         "paragraphs": [
-          "HIV tidak menular melalui kontak sehari-hari seperti berpelukan, berbagi makanan, atau berjabat tangan. Gunakan sumber kesehatan tepercaya untuk memahami cara penularan dan pencegahannya."
+          "HIV tidak menular melalui kontak sehari-hari seperti berpelukan, berciuman, berbagi makanan, atau berjabat tangan. Gunakan sumber kesehatan tepercaya untuk memahami cara penularan dan pencegahannya."
         ]
       }
     ],
@@ -44,21 +50,22 @@
     "description": "Memahami perbedaan antara virus HIV dan kondisi AIDS dengan bahasa sederhana.",
     "illustration": "/illustrations/learning.svg",
     "keyPoints": [
-      "HIV adalah virus; AIDS adalah tahap lanjut infeksi HIV yang tidak ditangani.",
+      "HIV adalah virus; AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak ditangani.",
       "Diagnosis HIV tidak berarti seseorang pasti mengalami AIDS.",
-      "Perawatan yang tepat dapat membantu mencegah perkembangan HIV."
+      "Perawatan yang tepat dan dimulai lebih awal dapat membantu mencegah perkembangan HIV."
     ],
     "sections": [
       {
         "heading": "HIV adalah virus",
         "paragraphs": [
-          "HIV menyerang sistem kekebalan tubuh. Seseorang dapat hidup dengan HIV tanpa mengalami AIDS, terutama dengan diagnosis, pengobatan, dan perawatan yang tepat."
+          "HIV menyerang sistem kekebalan tubuh dan membuat tubuh lebih mudah sakit akibat infeksi seperti tuberkulosis (TBC). Seseorang dapat hidup dengan HIV tanpa mengalami AIDS, terutama dengan diagnosis, pengobatan, dan perawatan yang tepat."
         ]
       },
       {
         "heading": "AIDS adalah tahap lanjut",
         "paragraphs": [
-          "AIDS adalah kondisi yang dapat terjadi bila HIV tidak ditangani dan sistem kekebalan tubuh menjadi sangat lemah. Perawatan medis dapat membantu mencegah perkembangan ini."
+          "AIDS adalah kondisi yang dapat terjadi bila HIV tidak ditangani dan sistem kekebalan tubuh menjadi sangat lemah, sering kali setelah bertahun-tahun. Perawatan medis dapat membantu mencegah perkembangan ini.",
+          "Tenaga kesehatan juga menggunakan istilah penyakit HIV lanjut (advanced HIV disease), misalnya ketika jumlah CD4 sangat rendah atau muncul kondisi tertentu. Kondisi ini membutuhkan perawatan khusus dari tenaga kesehatan."
         ]
       },
       {
@@ -69,7 +76,46 @@
       }
     ],
     "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
+    ]
+  },
+  {
+    "slug": "gejala-awal-hiv",
+    "title": "Gejala HIV: mengapa tes lebih penting",
+    "category": "Dasar HIV",
+    "readingTime": 3,
+    "description": "Kenali gejala yang mungkin muncul, dan mengapa hanya tes yang dapat memastikan status HIV.",
+    "illustration": "/illustrations/learning.svg",
+    "keyPoints": [
+      "Banyak orang dengan HIV tidak merasakan gejala pada awalnya.",
+      "Gejala awal dapat mirip flu dan juga muncul pada penyakit lain.",
+      "Hanya tes yang dapat memastikan status HIV."
+    ],
+    "sections": [
+      {
+        "heading": "Gejala berbeda di setiap tahap",
+        "paragraphs": [
+          "Beberapa minggu pertama setelah terinfeksi, sebagian orang tidak mengalami gejala apa pun. Sebagian lainnya mengalami sakit mirip flu, seperti demam, sakit kepala, ruam, dan sakit tenggorokan.",
+          "Seiring melemahnya sistem kekebalan tubuh, gejala lain dapat muncul, misalnya pembengkakan kelenjar getah bening, berat badan turun, demam, diare, dan batuk. Banyak orang baru mengetahui status HIV-nya pada tahap lanjut."
+        ]
+      },
+      {
+        "heading": "Gejala tidak dapat memastikan status HIV",
+        "paragraphs": [
+          "Gejala di atas juga dapat disebabkan oleh banyak penyakit lain, dan HIV bisa ada tanpa gejala. Satu-satunya cara untuk mengetahui status HIV adalah dengan tes."
+        ]
+      },
+      {
+        "heading": "Apa yang bisa dilakukan",
+        "paragraphs": [
+          "Jika kamu khawatir pernah terpapar HIV, bicarakan dengan tenaga kesehatan tentang tes, kapan perlu tes ulang, dan apakah PEP masih mungkin diberikan. Jangan menunggu muncul gejala."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
     ]
   },
   {
@@ -81,21 +127,27 @@
     "illustration": "/illustrations/community.svg",
     "keyPoints": [
       "HIV menular melalui cairan tubuh tertentu ketika virus masuk ke tubuh orang lain.",
-      "Pelukan, bersalaman, makanan, dan gigitan nyamuk bukan jalur penularan.",
-      "Kemungkinan paparan baru? Segera cari layanan kesehatan untuk membahas PEP."
+      "Pelukan, ciuman, bersalaman, makanan, bersin, dan gigitan nyamuk bukan jalur penularan.",
+      "Kemungkinan paparan baru? Segera cari layanan kesehatan untuk membahas PEP, paling lambat 72 jam."
     ],
     "sections": [
       {
         "heading": "Cara HIV dapat menular",
         "paragraphs": [
-          "HIV dapat ditularkan melalui cairan tubuh tertentu, seperti darah, semen, cairan vagina atau rektal, dan ASI, ketika virus masuk ke tubuh orang lain. Situasi yang dapat menimbulkan risiko meliputi hubungan seksual tanpa metode pencegahan, berbagi alat suntik, serta penularan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui.",
-          "Risiko bergantung pada situasi dan metode pencegahan yang digunakan. Tenaga kesehatan dapat memberi informasi dan pilihan yang sesuai tanpa menghakimi."
+          "HIV dapat ditularkan melalui cairan tubuh tertentu, seperti darah, semen, cairan vagina atau rektal, dan ASI, ketika virus masuk ke tubuh orang lain. Situasi yang dapat menimbulkan risiko meliputi hubungan seksual tanpa metode pencegahan, berbagi alat suntik, transfusi atau suntikan yang tidak aman, prosedur yang menggunakan alat tusuk atau potong tidak steril, serta penularan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui.",
+          "Memiliki infeksi menular seksual (IMS) lain juga dapat meningkatkan risiko tertular HIV. Risiko bergantung pada situasi dan metode pencegahan yang digunakan. Tenaga kesehatan dapat memberi informasi dan pilihan yang sesuai tanpa menghakimi."
         ]
       },
       {
         "heading": "Kontak sehari-hari tidak menularkan HIV",
         "paragraphs": [
-          "HIV tidak menular melalui pelukan, bersalaman, berbagi makanan atau toilet, batuk, bersin, maupun gigitan nyamuk. Berada di ruang yang sama atau menyentuh benda yang sama bukan jalur penularan HIV."
+          "HIV tidak menular melalui pelukan, ciuman, bersalaman, berbagi makanan, minuman, atau toilet, batuk, bersin, maupun gigitan nyamuk. Berada di ruang yang sama atau menyentuh benda yang sama bukan jalur penularan HIV."
+        ]
+      },
+      {
+        "heading": "Pengobatan juga mencegah penularan",
+        "paragraphs": [
+          "Orang dengan HIV yang minum ARV secara teratur dan mencapai viral load tidak terdeteksi tidak menularkan HIV kepada pasangan seksualnya. Karena itu, tes dan pengobatan dini penting untuk kesehatan diri sendiri maupun orang lain."
         ]
       },
       {
@@ -106,7 +158,8 @@
       }
     ],
     "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
     ]
   },
   {
@@ -117,7 +170,7 @@
     "description": "Kenali pilihan pencegahan HIV dan diskusikan yang sesuai dengan tenaga kesehatan.",
     "illustration": "/illustrations/prevention.svg",
     "keyPoints": [
-      "Pilihan pencegahan dapat mencakup kondom, PrEP, tes, dan alat suntik steril.",
+      "Pilihan pencegahan dapat mencakup kondom, PrEP (pil atau suntik), tes HIV dan IMS, sunat bagi laki-laki, dan alat suntik steril.",
       "PEP perlu dimulai sesegera mungkin, paling lambat 72 jam setelah kemungkinan paparan.",
       "Tenaga kesehatan dapat membantu memilih langkah yang sesuai."
     ],
@@ -125,7 +178,14 @@
       {
         "heading": "Pencegahan dapat disesuaikan",
         "paragraphs": [
-          "Pilihan pencegahan dapat mencakup kondom, PrEP, tidak berbagi alat suntik, tes HIV, dan dukungan layanan kesehatan. Tidak ada satu pilihan yang sama untuk semua orang; tenaga kesehatan dapat membantu membahas pilihan dan kebutuhanmu."
+          "Menurut WHO, risiko tertular HIV dapat dikurangi dengan menggunakan kondom, menjalani tes HIV dan IMS, sunat bagi laki-laki, serta memakai layanan pengurangan dampak buruk bagi pengguna napza suntik, termasuk tidak berbagi alat suntik. PrEP adalah pilihan tambahan.",
+          "Tidak ada satu pilihan yang sama untuk semua orang; tenaga kesehatan dapat membantu membahas pilihan dan kebutuhanmu."
+        ]
+      },
+      {
+        "heading": "PrEP sebelum kemungkinan paparan",
+        "paragraphs": [
+          "PrEP adalah obat antiretroviral yang dipakai orang HIV-negatif untuk mengurangi risiko tertular HIV. Bentuknya dapat berupa pil atau suntikan. PrEP tidak melindungi dari IMS lain, sehingga kondom tetap bermanfaat."
         ]
       },
       {
@@ -143,79 +203,8 @@
     ],
     "references": [
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Preventing HIV with PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" },
       { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
-    ]
-  },
-  {
-    "slug": "tes-hiv",
-    "title": "Tentang tes HIV",
-    "category": "Tes & perawatan",
-    "readingTime": 4,
-    "description": "Mengapa tes penting, apa itu window period, dan bagaimana mencari informasi yang tepat.",
-    "illustration": "/illustrations/care.svg",
-    "keyPoints": [
-      "Tes, bukan gejala, yang dapat mengetahui status HIV.",
-      "Window period berbeda menurut jenis tes.",
-      "Tanyakan waktu tes ulang dan kerahasiaan layanan kepada tenaga kesehatan."
-    ],
-    "sections": [
-      {
-        "heading": "Tes adalah cara mengetahui status HIV",
-        "paragraphs": [
-          "Gejala tidak dapat memastikan apakah seseorang memiliki HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV."
-        ]
-      },
-      {
-        "heading": "Memahami window period",
-        "paragraphs": [
-          "Setiap jenis tes memiliki window period, yaitu waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV dengan akurat. Lama waktunya berbeda menurut jenis tes. Tanyakan kepada tenaga kesehatan kapan perlu tes dan apakah tes ulang dibutuhkan."
-        ]
-      },
-      {
-        "heading": "Tes dan privasi",
-        "paragraphs": [
-          "Sebelum tes, kamu dapat menanyakan proses, kerahasiaan, dan dukungan yang tersedia. Kamu tidak perlu membagikan hasil tes kepada orang lain di luar kebutuhan layanan kesehatan yang kamu pilih."
-        ]
-      }
-    ],
-    "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
-    ]
-  },
-  {
-    "slug": "pengobatan-arv",
-    "title": "Mengenal pengobatan ARV",
-    "category": "Tes & perawatan",
-    "readingTime": 4,
-    "description": "Gambaran umum pengobatan antiretroviral dan pentingnya dukungan tenaga kesehatan.",
-    "illustration": "/illustrations/care.svg",
-    "keyPoints": [
-      "ARV mengendalikan HIV dan membantu menjaga kesehatan.",
-      "Pemilihan serta pemantauan obat dilakukan bersama tenaga kesehatan.",
-      "Jangan menghentikan atau mengubah obat tanpa arahan klinis."
-    ],
-    "sections": [
-      {
-        "heading": "Apa itu ARV?",
-        "paragraphs": [
-          "Terapi antiretroviral (ARV) menggunakan kombinasi obat untuk mengendalikan HIV. Pengobatan membantu orang dengan HIV menjaga kesehatan dan menurunkan jumlah virus di dalam tubuh."
-        ]
-      },
-      {
-        "heading": "Pengobatan bersifat personal",
-        "paragraphs": [
-          "Jenis obat, pemantauan, dan keputusan perawatan perlu dibahas dengan tenaga kesehatan. Jangan memulai, menghentikan, atau mengubah pengobatan berdasarkan informasi umum di situs ini."
-        ]
-      },
-      {
-        "heading": "Perawatan berkelanjutan",
-        "paragraphs": [
-          "Layanan kesehatan dapat membantu menjawab pertanyaan tentang pengobatan, efek samping, dan pemantauan. Jika ada hambatan untuk melanjutkan perawatan, bicarakan dengan tenaga kesehatan mengenai dukungan yang tersedia."
-        ]
-      }
-    ],
-    "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
     ]
   },
   {
@@ -227,20 +216,22 @@
     "illustration": "/illustrations/prevention.svg",
     "keyPoints": [
       "PrEP dibahas sebelum kemungkinan paparan; PEP setelah kemungkinan paparan.",
-      "PEP adalah tindakan yang sensitif waktu: cari bantuan dalam 72 jam.",
+      "PEP adalah tindakan darurat yang sensitif waktu: cari bantuan dalam 72 jam.",
       "Tenaga kesehatan menentukan kelayakan, obat, dan tindak lanjut."
     ],
     "sections": [
       {
         "heading": "PrEP digunakan sebelum kemungkinan paparan",
         "paragraphs": [
-          "PrEP adalah obat pencegahan HIV bagi orang yang HIV-negatif dan dapat memperoleh manfaat darinya. Tenaga kesehatan membantu menentukan apakah PrEP sesuai, cara menggunakannya, serta tes dan pemantauan yang diperlukan."
+          "PrEP adalah obat pencegahan HIV bagi orang yang HIV-negatif dan dapat memperoleh manfaat darinya. Sebelum mulai, kamu perlu tes HIV untuk memastikan belum terinfeksi, lalu menjalani kontrol rutin, tes HIV, dan pengambilan obat atau suntikan sesuai anjuran.",
+          "PrEP pil perlu diminum sesuai anjuran agar efektif, dan perlu waktu untuk mencapai perlindungan maksimal. Menurut CDC, sekitar 7 hari pemakaian harian untuk seks anal reseptif, dan sekitar 21 hari untuk seks vaginal reseptif serta penggunaan napza suntik. Untuk PrEP suntik, waktunya bergantung pada jenis suntikan."
         ]
       },
       {
         "heading": "PEP digunakan setelah kemungkinan paparan",
         "paragraphs": [
-          "PEP adalah obat darurat setelah kemungkinan paparan HIV. Hubungi layanan kesehatan sesegera mungkin: PEP perlu dimulai dalam waktu 72 jam, dan semakin cepat dimulai semakin baik. Tenaga kesehatan akan menilai situasi dan langkah selanjutnya."
+          "PEP adalah obat darurat setelah kemungkinan paparan HIV, misalnya saat berhubungan seksual dan kondom robek, berbagi alat suntik, kekerasan seksual, atau kecelakaan kerja seperti tertusuk jarum. Hubungi layanan kesehatan sesegera mungkin: PEP perlu dimulai dalam waktu 72 jam, dan semakin cepat dimulai semakin baik.",
+          "Bila diresepkan, PEP diminum setiap hari selama 28 hari. Efek samping seperti mual dapat terjadi dan umumnya bisa ditangani. PEP hanya untuk keadaan darurat dan bukan pengganti pencegahan rutin; bila paparan sering terjadi, bicarakan PrEP dengan tenaga kesehatan."
         ]
       },
       {
@@ -252,7 +243,180 @@
     ],
     "references": [
       { "label": "CDC — Preventing HIV with PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" },
-      { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+      { "label": "CDC — Preventing HIV with PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "slug": "prep-suntik",
+    "title": "PrEP suntik: pilihan pencegahan yang lebih baru",
+    "category": "Pencegahan",
+    "readingTime": 4,
+    "description": "Gambaran PrEP jangka panjang berbentuk suntikan, termasuk lenacapavir, dan perkembangannya di Indonesia.",
+    "illustration": "/illustrations/prevention.svg",
+    "keyPoints": [
+      "Selain pil, WHO merekomendasikan PrEP suntik jangka panjang, termasuk cabotegravir dan lenacapavir.",
+      "Di Indonesia, Kemenkes menyiapkan lenacapavir suntik enam bulanan secara terbatas dan akan mengevaluasinya.",
+      "PrEP tidak melindungi dari IMS lain; kondom tetap penting."
+    ],
+    "sections": [
+      {
+        "heading": "Pilihan PrEP yang direkomendasikan WHO",
+        "paragraphs": [
+          "WHO merekomendasikan beberapa metode PrEP: pil tenofovir (TDF) oral, cincin vagina dapivirine, suntikan cabotegravir kerja panjang, dan suntikan lenacapavir kerja panjang. Lenacapavir telah disetujui FDA untuk pencegahan HIV.",
+          "Waktu hingga perlindungan penuh berbeda menurut jenis PrEP. Beberapa suntikan memerlukan langkah tambahan di awal, sehingga ikuti arahan tenaga kesehatan."
+        ]
+      },
+      {
+        "heading": "Perkembangan di Indonesia",
+        "paragraphs": [
+          "Pada 3 Desember 2026, Wakil Menteri Kesehatan menyampaikan bahwa pemerintah menyiapkan sekitar 1.800 suntikan lenacapavir sebagai PrEP yang diberikan enam bulan sekali. Tahap awal ini untuk daerah dengan angka HIV tinggi seperti Jakarta, Bandung, dan Bali, dibiayai Global Fund tanpa biaya bagi penerima, dan akan dievaluasi.",
+          "Karena program ini masih terbatas, kriteria penerima dan lokasi layanan ditentukan oleh program. Tanyakan langsung ke fasilitas kesehatan atau Halo Kemenkes (1500-567) mengenai ketersediaannya."
+        ]
+      },
+      {
+        "heading": "Tetap lengkapi dengan perlindungan lain",
+        "paragraphs": [
+          "PrEP menurunkan risiko HIV tetapi tidak mencegah IMS lain seperti sifilis, gonore, dan klamidia, maupun kehamilan. Kondom dan tes berkala tetap bermanfaat. Jangan memulai atau menghentikan PrEP tanpa arahan tenaga kesehatan."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Preventing HIV with PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" },
+      { "label": "ANTARA — Kemenkes siapkan lenacapavir untuk pencegahan HIV (3 Des 2026)", "url": "https://www.antaranews.com/berita/5895899/kemenkes-siapkan-lenacapavir-kuatkan-akses-pencegahan-hiv-di-ri" }
+    ]
+  },
+  {
+    "slug": "tes-hiv",
+    "title": "Tentang tes HIV",
+    "category": "Tes & perawatan",
+    "readingTime": 5,
+    "description": "Mengapa tes penting, apa itu window period, dan bagaimana mencari informasi yang tepat.",
+    "illustration": "/illustrations/care.svg",
+    "keyPoints": [
+      "Tes, bukan gejala, yang dapat mengetahui status HIV.",
+      "Window period berbeda menurut jenis tes: dari sekitar 10 hari hingga 90 hari.",
+      "Tanyakan waktu tes ulang dan kerahasiaan layanan kepada tenaga kesehatan."
+    ],
+    "sections": [
+      {
+        "heading": "Tes adalah cara mengetahui status HIV",
+        "paragraphs": [
+          "Gejala tidak dapat memastikan apakah seseorang memiliki HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat untuk mengetahui status HIV. Layanan tes HIV di Indonesia tersedia di rumah sakit, puskesmas, klinik, serta layanan berbasis komunitas."
+        ]
+      },
+      {
+        "heading": "Jenis tes dan hasilnya",
+        "paragraphs": [
+          "Ada tiga jenis tes HIV: tes antibodi, tes antigen/antibodi, dan tes asam nukleat (NAT). Tes cepat dapat memberi hasil dalam 30 menit atau kurang, sedangkan tes laboratorium dapat memakan waktu beberapa hari.",
+          "Tidak ada satu tes tunggal yang cukup untuk diagnosis positif. Hasil reaktif perlu dikonfirmasi oleh tenaga kesehatan atau petugas terlatih sebelum seseorang memulai pengobatan."
+        ]
+      },
+      {
+        "heading": "Memahami window period",
+        "paragraphs": [
+          "Setiap jenis tes memiliki window period, yaitu waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV dengan akurat. Menurut CDC, perkiraannya: NAT sekitar 10–33 hari, tes antigen/antibodi laboratorium sekitar 18–45 hari, tes cepat antigen/antibodi sekitar 18–90 hari, dan tes antibodi sekitar 23–90 hari.",
+          "Jika hasil tes negatif setelah kemungkinan paparan, tes ulang setelah window period berakhir. Tanyakan kepada tenaga kesehatan kapan perlu tes dan apakah tes ulang dibutuhkan."
+        ]
+      },
+      {
+        "heading": "Tes saat hamil dan privasi",
+        "paragraphs": [
+          "Tes HIV dianjurkan pada setiap kehamilan agar bayi dapat dilindungi sejak dini. Sebelum tes, kamu dapat menanyakan proses, kerahasiaan, dan dukungan yang tersedia.",
+          "Kamu tidak perlu membagikan hasil tes kepada orang lain di luar kebutuhan layanan kesehatan yang kamu pilih."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "Kemenkes — Perluasan layanan tes HIV (25 Jul 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-luruskan-data-hiv-sidoarjo-temuan-meningkat-karena-skrining-semakin-luas" }
+    ]
+  },
+  {
+    "slug": "tes-mandiri-hiv",
+    "title": "Tes mandiri HIV: apa yang perlu diketahui",
+    "category": "Tes & perawatan",
+    "readingTime": 3,
+    "description": "Gambaran tes HIV yang dilakukan sendiri, cara membaca hasilnya, dan langkah setelahnya.",
+    "illustration": "/illustrations/care.svg",
+    "keyPoints": [
+      "Tes mandiri dapat dilakukan sendiri di tempat pribadi dan hasilnya keluar dalam sekitar 20 menit.",
+      "Hasil positif harus dikonfirmasi dengan tes lanjutan oleh tenaga kesehatan.",
+      "Window period tetap berlaku; hasil negatif bisa perlu diulang."
+    ],
+    "sections": [
+      {
+        "heading": "Apa itu tes mandiri?",
+        "paragraphs": [
+          "WHO menyebutkan bahwa orang dapat menggunakan alat tes mandiri HIV untuk menguji diri sendiri. Tes ini dapat dilakukan di rumah atau tempat pribadi, dan menurut CDC hasilnya dapat diketahui dalam sekitar 20 menit. Ikuti petunjuk pabrik alat tes dengan cermat."
+        ]
+      },
+      {
+        "heading": "Membaca hasil dengan hati-hati",
+        "paragraphs": [
+          "Tes mandiri bukan diagnosis akhir. Jika hasilnya positif, kamu perlu pemeriksaan lanjutan di fasilitas kesehatan untuk memastikannya. Jika hasilnya tidak valid, alat tes tidak bekerja dan kamu perlu mengulang dengan alat baru atau datang ke layanan kesehatan.",
+          "Sebagian besar tes mandiri adalah tes antibodi, sehingga hasil negatif segera setelah kemungkinan paparan belum tentu akurat. Tes ulang setelah window period bila diperlukan."
+        ]
+      },
+      {
+        "heading": "Setelah mendapat hasil",
+        "paragraphs": [
+          "Apa pun hasilnya, tenaga kesehatan dapat membantu menjelaskan langkah berikutnya, termasuk pilihan pencegahan atau pengobatan. Gunakan produk yang berizin dan tanyakan ke fasilitas kesehatan bila ragu."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "slug": "pengobatan-arv",
+    "title": "Mengenal pengobatan ARV",
+    "category": "Tes & perawatan",
+    "readingTime": 5,
+    "description": "Gambaran umum pengobatan antiretroviral dan pentingnya dukungan tenaga kesehatan.",
+    "illustration": "/illustrations/care.svg",
+    "keyPoints": [
+      "ARV mengendalikan HIV dan membantu menjaga kesehatan; pengobatan sebaiknya dimulai sedini mungkin setelah diagnosis.",
+      "Pemilihan serta pemantauan obat dilakukan bersama tenaga kesehatan.",
+      "Jangan menghentikan atau mengubah obat tanpa arahan klinis."
+    ],
+    "sections": [
+      {
+        "heading": "Apa itu ARV?",
+        "paragraphs": [
+          "Terapi antiretroviral (ARV) menggunakan kombinasi obat untuk mengendalikan HIV. Pengobatan menurunkan jumlah virus di dalam tubuh, membantu sistem kekebalan menguat, dan menghentikan munculnya gejala.",
+          "Menurut CDC, semua orang dengan HIV dianjurkan menjalani pengobatan, dan sebaiknya dimulai sesegera mungkin setelah diagnosis. Sebagian besar orang dapat mengendalikan HIV dalam sekitar enam bulan."
+        ]
+      },
+      {
+        "heading": "Bentuk pengobatan",
+        "paragraphs": [
+          "Pengobatan HIV umumnya berupa pil yang diminum setiap hari. Pada kondisi tertentu, tersedia pula suntikan jangka panjang. Namun suntikan hanya cocok untuk sebagian orang dan harus ditentukan oleh dokter."
+        ]
+      },
+      {
+        "heading": "Pengobatan bersifat personal",
+        "paragraphs": [
+          "Jenis obat, pemantauan, dan keputusan perawatan perlu dibahas dengan tenaga kesehatan. Jangan memulai, menghentikan, atau mengubah pengobatan berdasarkan informasi umum di situs ini.",
+          "Pemantauan rutin, termasuk pemeriksaan viral load dan CD4, membantu dokter memastikan pengobatan bekerja. Minum obat sesuai anjuran juga membantu mencegah resistansi obat."
+        ]
+      },
+      {
+        "heading": "Perawatan berkelanjutan",
+        "paragraphs": [
+          "ARV tersedia melalui fasilitas pelayanan kesehatan yang menyediakan layanan HIV; tanyakan fasilitas terdekat kepada puskesmas atau Halo Kemenkes (1500-567). Jika terlewat satu dosis, tanyakan petunjuk kepada dokter atau apoteker.",
+          "Jika ada hambatan untuk melanjutkan perawatan, seperti efek samping, jarak, atau stigma, bicarakan dengan tenaga kesehatan mengenai dukungan yang tersedia."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV (3 Des 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030" }
     ]
   },
   {
@@ -264,20 +428,21 @@
     "illustration": "/illustrations/community.svg",
     "keyPoints": [
       "U=U: viral load yang tetap tidak terdeteksi dengan pengobatan berarti tidak menularkan HIV melalui hubungan seksual.",
-      "Status viral load diketahui lewat pemeriksaan dan pemantauan.",
+      "Status viral load diketahui lewat pemeriksaan dan pemantauan rutin.",
       "Informasi U=U tidak menghapus hak seseorang atas privasi."
     ],
     "sections": [
       {
         "heading": "Undetectable = Untransmittable",
         "paragraphs": [
-          "U=U berarti undetectable = untransmittable. Bukti ilmiah menunjukkan orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual."
+          "U=U berarti undetectable = untransmittable. WHO dan CDC menyatakan bahwa orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV kepada pasangan seksualnya.",
+          "Menurut CDC, viral load tidak terdeteksi juga mencegah penularan selama kehamilan, persalinan, dan proses melahirkan. Untuk penggunaan alat suntik bersama, risikonya kemungkinan menurun, tetapi besarnya belum diketahui."
         ]
       },
       {
         "heading": "Pemantauan tetap penting",
         "paragraphs": [
-          "Status viral load diketahui melalui pemeriksaan dan pemantauan layanan kesehatan. Diskusikan hasil serta jadwal pemeriksaan dengan tenaga kesehatan yang mendampingi."
+          "Status viral load diketahui melalui pemeriksaan dan pemantauan layanan kesehatan. Minum obat sesuai anjuran dan menjalani pemeriksaan rutin diperlukan untuk mencapai serta mempertahankan viral load tidak terdeteksi. Diskusikan hasil serta jadwal pemeriksaan dengan tenaga kesehatan yang mendampingi."
         ]
       },
       {
@@ -288,7 +453,7 @@
       }
     ],
     "references": [
-      { "label": "CDC — HIV Treatment as Prevention", "url": "https://www.cdc.gov/hiv/risk/art/index.html" },
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" },
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
     ]
   },
@@ -301,20 +466,22 @@
     "illustration": "/illustrations/care.svg",
     "keyPoints": [
       "HIV dapat ditularkan selama kehamilan, persalinan, atau menyusui.",
-      "Pemeriksaan dan perawatan yang sesuai dapat sangat mengurangi risiko.",
+      "Tes saat hamil dan pengobatan ARV sedini mungkin dapat sangat mengurangi risiko.",
       "Rencana perawatan perlu dibuat bersama tenaga kesehatan."
     ],
     "sections": [
       {
         "heading": "Dukungan kesehatan dapat mengurangi risiko",
         "paragraphs": [
-          "HIV dapat ditularkan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Pemeriksaan, pengobatan, dan perawatan yang sesuai dapat sangat mengurangi risiko penularan."
+          "HIV dapat ditularkan dari orang tua ke bayi selama kehamilan, persalinan, atau menyusui. Tes pada setiap kehamilan serta pengobatan yang sesuai dapat sangat mengurangi risiko penularan.",
+          "WHO menyarankan ibu hamil dengan HIV mendapat dan minum ARV sesegera mungkin. Hal ini melindungi kesehatan ibu dan membantu mencegah penularan ke janin atau lewat ASI. Di Indonesia, layanan ini dikenal sebagai Pencegahan Penularan HIV dari Ibu ke Anak (PPIA)."
         ]
       },
       {
         "heading": "Rencana perawatan perlu dibuat bersama tenaga kesehatan",
         "paragraphs": [
-          "Pilihan pengobatan, persalinan, pemberian makan bayi, dan tindak lanjut bergantung pada kondisi dan panduan medis. Bicarakan sedini mungkin dengan tenaga kesehatan; jangan mengubah pengobatan tanpa arahan mereka."
+          "Pilihan pengobatan, persalinan, pemberian makan bayi, dan tindak lanjut bergantung pada kondisi dan panduan medis. Bicarakan sedini mungkin dengan tenaga kesehatan; jangan mengubah pengobatan tanpa arahan mereka.",
+          "Bayi yang lahir dari ibu dengan HIV memerlukan tes khusus. Pada bayi di bawah 18 bulan, tes antibodi cepat tidak cukup, sehingga diperlukan tes virologi, yang dapat dilakukan sejak lahir atau pada usia sekitar 6 minggu."
         ]
       },
       {
@@ -325,6 +492,47 @@
       }
     ],
     "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" },
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" }
+    ]
+  },
+  {
+    "slug": "hiv-di-indonesia",
+    "title": "HIV di Indonesia: kondisi terkini dan layanan",
+    "category": "Tes & perawatan",
+    "readingTime": 4,
+    "description": "Data terbaru dari Kemenkes, target 2030, dan cara menghubungi layanan informasi.",
+    "illustration": "/illustrations/community.svg",
+    "keyPoints": [
+      "Kemenkes memperkirakan sekitar 557 ribu orang hidup dengan HIV di Indonesia pada 2026.",
+      "Hingga Oktober 2026, 76% mengetahui status HIV dan 66% dari mereka menjalani pengobatan ARV.",
+      "Halo Kemenkes (1500-567) dapat menjadi pintu informasi layanan."
+    ],
+    "sections": [
+      {
+        "heading": "Gambaran terkini",
+        "paragraphs": [
+          "Menurut Kemenkes, estimasi tahun 2026 menunjukkan sekitar 557 ribu orang dengan HIV (ODHIV) di Indonesia. Hingga Oktober 2026, sekitar 76% atau 424.314 orang telah mengetahui status HIV-nya. Dari jumlah itu, 66% atau 280.638 orang menjalani pengobatan ARV, dan 56% atau 157.179 orang telah mencapai supresi virus.",
+          "Angka ini masih di bawah target 95-95-95 pada 2030, yaitu 95% ODHIV mengetahui statusnya, 95% dari mereka menjalani pengobatan, dan 95% dari yang diobati mencapai supresi virus."
+        ]
+      },
+      {
+        "heading": "Fokus 2026: akses tanpa stigma",
+        "paragraphs": [
+          "Peringatan Hari AIDS Sedunia 2026 mengusung tema Ending AIDS Starts With Access. Kemenkes menekankan layanan HIV yang merata, inklusif, dan bebas diskriminasi, serta integrasi pemeriksaan HIV ke dalam layanan kesehatan rutin.",
+          "Kemenkes juga menyoroti bahwa ODHIV tidak hanya membutuhkan obat, tetapi juga kesempatan bekerja dan diperlakukan setara, termasuk di lingkungan kerja."
+        ]
+      },
+      {
+        "heading": "Ke mana mencari informasi",
+        "paragraphs": [
+          "Untuk informasi layanan, kamu dapat menghubungi Halo Kemenkes melalui hotline 1500-567, atau bertanya ke puskesmas, klinik, dan rumah sakit terdekat. Data dan layanan dapat berubah, jadi periksa kembali informasi terbaru dari Kemenkes."
+        ]
+      }
+    ],
+    "references": [
+      { "label": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV dan Hapus Stigma (3 Des 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030" },
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
     ]
   },
@@ -358,10 +566,17 @@
         "paragraphs": [
           "Hindari menyalahkan atau memberi label. Sampaikan informasi dari sumber tepercaya dan dukung akses ke layanan kesehatan bila orang tersebut menginginkannya."
         ]
+      },
+      {
+        "heading": "Stigma menghambat tes dan pengobatan",
+        "paragraphs": [
+          "Stigma dan diskriminasi menjadi salah satu hambatan utama dalam pencegahan, pengobatan, dan perawatan HIV, karena membuat orang takut untuk tes dan melanjutkan pengobatan. HIV tidak menular lewat bersalaman, makan bersama, atau bersin, sehingga tidak ada alasan medis untuk menjauhi atau memberhentikan seseorang dari pekerjaannya karena status HIV."
+        ]
       }
     ],
     "references": [
-      { "label": "UNAIDS — HIV-related stigma and discrimination", "url": "https://www.unaids.org/en/topic/stigma-discrimination" }
+      { "label": "UNAIDS — HIV-related stigma and discrimination", "url": "https://unaids.org/en/keywords/stigma-and-discrimination" },
+      { "label": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV dan Hapus Stigma (3 Des 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030" }
     ]
   }
 ]

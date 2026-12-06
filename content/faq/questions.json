@@ -1,7 +1,7 @@
 [
   {
     "question": "Apakah HIV menular lewat pelukan atau berbagi makanan?",
-    "answer": "Tidak. Pelukan, bersalaman, berbagi makanan atau toilet, batuk, dan gigitan nyamuk bukan jalur penularan HIV.",
+    "answer": "Tidak. Pelukan, ciuman, bersalaman, berbagi makanan atau toilet, batuk, bersin, dan gigitan nyamuk bukan jalur penularan HIV.",
     "category": "Penularan",
     "relatedSlug": "cara-penularan",
     "references": [
@@ -10,7 +10,7 @@
   },
   {
     "question": "Bagaimana HIV dapat menular?",
-    "answer": "HIV menular ketika cairan tubuh tertentu—seperti darah, semen, cairan vagina atau rektal, dan ASI—masuk ke tubuh orang lain. Jalurnya meliputi hubungan seksual tanpa pencegahan, berbagi alat suntik, atau dari orang tua ke bayi.",
+    "answer": "HIV menular ketika cairan tubuh tertentu—seperti darah, semen, cairan vagina atau rektal, dan ASI—masuk ke tubuh orang lain. Jalurnya meliputi hubungan seksual tanpa pencegahan, berbagi alat suntik, transfusi atau suntikan yang tidak aman, serta dari orang tua ke bayi saat kehamilan, persalinan, atau menyusui.",
     "category": "Penularan",
     "relatedSlug": "cara-penularan",
     "references": [
@@ -19,11 +19,21 @@
   },
   {
     "question": "Apa bedanya HIV dan AIDS?",
-    "answer": "HIV adalah virus; AIDS adalah tahap lanjut infeksi HIV yang tidak ditangani. Diagnosis HIV tidak berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah perkembangannya.",
+    "answer": "HIV adalah virus; AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak ditangani, biasanya terjadi setelah bertahun-tahun. Diagnosis HIV tidak berarti seseorang pasti mengalami AIDS. Pengobatan dapat membantu mencegah perkembangannya.",
     "category": "Dasar HIV",
     "relatedSlug": "hiv-dan-aids",
     "references": [
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+    ]
+  },
+  {
+    "question": "Apa saja gejala awal HIV?",
+    "answer": "Banyak orang tidak merasakan gejala di awal. Sebagian mengalami sakit mirip flu, seperti demam, sakit kepala, ruam, dan sakit tenggorokan. Gejala ini juga muncul pada banyak penyakit lain, sehingga hanya tes yang dapat memastikan status HIV.",
+    "category": "Dasar HIV",
+    "relatedSlug": "gejala-awal-hiv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
     ]
   },
   {
@@ -46,21 +56,80 @@
     ]
   },
   {
+    "question": "Berapa lama PEP diminum?",
+    "answer": "Menurut CDC, bila PEP diresepkan, obat diminum setiap hari selama 28 hari. Efek samping seperti mual dapat terjadi dan umumnya bisa ditangani. Dosis dan jadwal ditentukan tenaga kesehatan; jangan memulai atau menghentikannya sendiri.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-dan-pep",
+    "references": [
+      { "label": "CDC — PEP", "url": "https://www.cdc.gov/hiv/prevention/pep.html" }
+    ]
+  },
+  {
+    "question": "Apakah ada PrEP dalam bentuk suntik?",
+    "answer": "Ada. Selain pil, WHO merekomendasikan PrEP suntik kerja panjang, yaitu cabotegravir dan lenacapavir. Di Indonesia, Kemenkes menyiapkan lenacapavir suntik enam bulanan secara terbatas dan akan mengevaluasinya. Tanyakan ketersediaan kepada fasilitas kesehatan.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-suntik",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "ANTARA — Kemenkes siapkan lenacapavir (3 Des 2026)", "url": "https://www.antaranews.com/berita/5895899/kemenkes-siapkan-lenacapavir-kuatkan-akses-pencegahan-hiv-di-ri" }
+    ]
+  },
+  {
+    "question": "Apakah PrEP melindungi dari infeksi menular seksual lain?",
+    "answer": "Tidak. PrEP mencegah HIV, tetapi tidak mencegah infeksi menular seksual lain atau kehamilan. Kondom dapat membantu mencegah beberapa IMS. Tenaga kesehatan dapat menjelaskan pilihan pencegahan yang sesuai.",
+    "category": "Pencegahan",
+    "relatedSlug": "prep-dan-pep",
+    "references": [
+      { "label": "CDC — PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" }
+    ]
+  },
+  {
     "question": "Bisakah gejala memastikan status HIV?",
     "answer": "Tidak. Gejala saja tidak dapat memastikan status HIV. Tes adalah cara untuk mengetahuinya; tanyakan tenaga kesehatan kapan tes atau tes ulang sesuai dengan jenis tes dan waktunya.",
     "category": "Tes",
     "relatedSlug": "tes-hiv",
     "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
+    ]
+  },
+  {
+    "question": "Apa itu window period?",
+    "answer": "Window period adalah waktu antara kemungkinan paparan dan saat tes dapat mendeteksi HIV. Lamanya berbeda menurut jenis tes: perkiraan CDC sekitar 10–33 hari untuk NAT, 18–45 hari untuk antigen/antibodi laboratorium, dan hingga 90 hari untuk beberapa tes cepat. Bila hasil negatif setelah kemungkinan paparan, tes ulang setelah window period.",
+    "category": "Tes",
+    "relatedSlug": "tes-hiv",
+    "references": [
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
+    ]
+  },
+  {
+    "question": "Apakah tes mandiri HIV bisa dipercaya?",
+    "answer": "Tes mandiri dapat memberi hasil sekitar 20 menit, tetapi bukan diagnosis akhir. Hasil positif harus dikonfirmasi oleh tenaga kesehatan, dan hasil negatif segera setelah kemungkinan paparan mungkin perlu diulang setelah window period.",
+    "category": "Tes",
+    "relatedSlug": "tes-mandiri-hiv",
+    "references": [
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" },
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
     ]
   },
   {
+    "question": "Apa langkah berikutnya setelah hasil tes positif?",
+    "answer": "Hubungi tenaga kesehatan untuk konfirmasi sesuai prosedur dan membahas perawatan. ARV dianjurkan dimulai sesegera mungkin setelah diagnosis. Kamu berhak mendapat layanan yang menjaga privasi dan menghormati pilihanmu.",
+    "category": "Tes",
+    "relatedSlug": "tes-hiv",
+    "references": [
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" }
+    ]
+  },
+  {
     "question": "Apa itu ARV?",
-    "answer": "ARV adalah obat antiretroviral untuk mengendalikan HIV. Pengobatan dan pemantauan dibahas bersama tenaga kesehatan; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
+    "answer": "ARV adalah obat antiretroviral untuk mengendalikan HIV dengan menurunkan jumlah virus di tubuh. Pengobatan dan pemantauan dibahas bersama tenaga kesehatan; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
     "category": "Perawatan",
     "relatedSlug": "pengobatan-arv",
     "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" }
     ]
   },
   {
@@ -69,34 +138,17 @@
     "category": "Perawatan",
     "relatedSlug": "u-equals-u",
     "references": [
-      { "label": "CDC — HIV Treatment as Prevention", "url": "https://www.cdc.gov/hiv/risk/art/index.html" }
+      { "label": "CDC — Treating HIV", "url": "https://www.cdc.gov/hiv/treatment/index.html" },
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
     ]
   },
   {
     "question": "Apakah HIV bisa disembuhkan?",
-    "answer": "Saat ini ARV dapat mengendalikan HIV, tetapi bukan obat yang menghilangkan HIV dari tubuh. Dengan perawatan berkelanjutan, orang dengan HIV dapat menjaga kesehatannya.",
+    "answer": "Saat ini belum ada obat yang menyembuhkan HIV. ARV dapat mengendalikan HIV, tetapi tidak menghilangkannya dari tubuh. Dengan perawatan berkelanjutan, orang dengan HIV dapat menjaga kesehatannya dan hidup panjang.",
     "category": "Perawatan",
     "relatedSlug": "pengobatan-arv",
     "references": [
       { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
-    ]
-  },
-  {
-    "question": "Apa langkah berikutnya setelah hasil tes positif?",
-    "answer": "Hubungi tenaga kesehatan untuk konfirmasi sesuai prosedur dan membahas perawatan. ARV tersedia untuk mengendalikan HIV. Kamu berhak mendapat layanan yang menjaga privasi dan menghormati pilihanmu.",
-    "category": "Tes",
-    "relatedSlug": "tes-hiv",
-    "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
-    ]
-  },
-  {
-    "question": "Apakah PrEP melindungi dari infeksi menular seksual lain?",
-    "answer": "Tidak. PrEP mencegah HIV, tetapi tidak mencegah infeksi menular seksual lain atau kehamilan. Tenaga kesehatan dapat menjelaskan pilihan pencegahan yang sesuai.",
-    "category": "Pencegahan",
-    "relatedSlug": "prep-dan-pep",
-    "references": [
-      { "label": "CDC — PrEP", "url": "https://www.cdc.gov/hiv/prevention/prep.html" }
     ]
   },
   {
@@ -110,11 +162,30 @@
   },
   {
     "question": "Bisakah perawatan mengurangi risiko HIV ditularkan ke bayi?",
-    "answer": "Ya. Pemeriksaan dan perawatan yang sesuai dapat sangat mengurangi risiko penularan selama kehamilan, persalinan, atau menyusui. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
+    "answer": "Ya. Tes saat hamil serta pemeriksaan dan perawatan yang sesuai dapat sangat mengurangi risiko penularan selama kehamilan, persalinan, atau menyusui. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
     "category": "Perawatan",
     "relatedSlug": "hiv-dan-kehamilan",
     "references": [
-      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" }
+      { "label": "WHO — HIV and AIDS", "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids" },
+      { "label": "CDC — Getting Tested for HIV", "url": "https://www.cdc.gov/hiv/testing/index.html" }
+    ]
+  },
+  {
+    "question": "Bolehkah orang dengan HIV tetap bekerja seperti biasa?",
+    "answer": "Tidak ada alasan medis untuk menjauhi atau memberhentikan seseorang dari pekerjaan karena HIV, sebab HIV tidak menular lewat bersalaman, makan bersama, atau bersin. Kemenkes menekankan bahwa orang dengan HIV membutuhkan kesempatan bekerja dan diperlakukan setara.",
+    "category": "Penularan",
+    "relatedSlug": "dukungan-tanpa-stigma",
+    "references": [
+      { "label": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV (3 Des 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030" }
+    ]
+  },
+  {
+    "question": "Ke mana saya bisa bertanya tentang layanan HIV di Indonesia?",
+    "answer": "Kamu dapat bertanya ke puskesmas, klinik, atau rumah sakit terdekat, atau menghubungi Halo Kemenkes di 1500-567. Ketersediaan layanan dapat berbeda antardaerah dan dapat berubah.",
+    "category": "Tes",
+    "relatedSlug": "hiv-di-indonesia",
+    "references": [
+      { "label": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV (3 Des 2026)", "url": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030" }
     ]
   }
 ]

@@ -15,7 +15,7 @@
     "question": "HIV dan AIDS adalah hal yang sama.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Mitos",
-    "explanation": "HIV adalah virus. AIDS adalah tahap lanjut dari infeksi HIV yang tidak diobati.",
+    "explanation": "HIV adalah virus. AIDS adalah tahap paling lanjut dari infeksi HIV yang tidak diobati, biasanya setelah bertahun-tahun.",
     "category": "Dasar HIV",
     "source": "WHO — HIV and AIDS",
     "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
@@ -28,8 +28,8 @@
     "correctAnswer": "Fakta",
     "explanation": "Gejala tidak bisa memastikan status HIV. Tes dan konsultasi tenaga kesehatan adalah cara yang tepat.",
     "category": "Tes",
-    "source": "WHO — HIV and AIDS",
-    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "source": "CDC — Getting Tested for HIV",
+    "sourceUrl": "https://www.cdc.gov/hiv/testing/index.html",
     "relatedSlug": "tes-hiv"
   },
   {
@@ -59,7 +59,7 @@
     "question": "Orang dengan HIV dapat menjaga kesehatannya dengan perawatan yang tepat.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Fakta",
-    "explanation": "Terapi ARV membantu mengendalikan HIV. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
+    "explanation": "Terapi ARV membantu mengendalikan HIV sehingga orang dengan HIV dapat hidup panjang dan sehat. Rencana perawatan perlu dibahas dengan tenaga kesehatan.",
     "category": "Perawatan",
     "source": "WHO — HIV and AIDS",
     "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
@@ -81,10 +81,10 @@
     "question": "Hasil tes HIV selalu langsung akurat setelah paparan.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Mitos",
-    "explanation": "Setiap jenis tes memiliki window period yang berbeda. Tanyakan tenaga kesehatan kapan waktu tes dan tes ulang yang sesuai.",
+    "explanation": "Setiap jenis tes memiliki window period yang berbeda, dari sekitar 10 hari hingga 90 hari. Tanyakan tenaga kesehatan kapan waktu tes dan tes ulang yang sesuai.",
     "category": "Tes",
-    "source": "WHO — HIV and AIDS",
-    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "source": "CDC — Getting Tested for HIV",
+    "sourceUrl": "https://www.cdc.gov/hiv/testing/index.html",
     "relatedSlug": "tes-hiv"
   },
   {
@@ -92,7 +92,7 @@
     "question": "PrEP adalah pilihan pencegahan yang dapat dibahas sebelum kemungkinan paparan HIV.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Fakta",
-    "explanation": "PrEP dapat menjadi pilihan bagi orang yang dapat memperoleh manfaat darinya. Tenaga kesehatan membantu menilai kebutuhan dan pemantauan.",
+    "explanation": "PrEP dapat menjadi pilihan bagi orang HIV-negatif yang dapat memperoleh manfaat darinya. Tenaga kesehatan membantu menilai kebutuhan dan pemantauan.",
     "category": "Pencegahan",
     "source": "CDC — Preventing HIV with PrEP",
     "sourceUrl": "https://www.cdc.gov/hiv/prevention/prep.html",
@@ -103,10 +103,10 @@
     "question": "U=U berlaku untuk penularan HIV melalui hubungan seksual ketika viral load tetap tidak terdeteksi dengan pengobatan.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Fakta",
-    "explanation": "Bukti ilmiah menunjukkan orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual.",
+    "explanation": "Orang dengan HIV yang menjalani pengobatan dan mempertahankan viral load tidak terdeteksi tidak menularkan HIV melalui hubungan seksual.",
     "category": "Perawatan & relasi",
-    "source": "CDC — HIV Treatment as Prevention",
-    "sourceUrl": "https://www.cdc.gov/hiv/risk/art/index.html",
+    "source": "CDC — Treating HIV",
+    "sourceUrl": "https://www.cdc.gov/hiv/treatment/index.html",
     "relatedSlug": "u-equals-u"
   },
   {
@@ -116,7 +116,7 @@
     "correctAnswer": "Mitos",
     "explanation": "PrEP dibahas sebelum kemungkinan paparan. Setelah kemungkinan paparan, segera hubungi layanan kesehatan untuk membahas PEP.",
     "category": "Pencegahan",
-    "source": "CDC — Preventing HIV with PrEP and PEP",
+    "source": "CDC — Preventing HIV with PEP",
     "sourceUrl": "https://www.cdc.gov/hiv/prevention/pep.html",
     "relatedSlug": "prep-dan-pep"
   },
@@ -125,10 +125,98 @@
     "question": "ARV mengendalikan HIV, tetapi pengobatan tetap perlu dipantau tenaga kesehatan.",
     "options": ["Mitos", "Fakta"],
     "correctAnswer": "Fakta",
-    "explanation": "ARV membantu mengendalikan HIV. Tenaga kesehatan memantau pengobatan; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
+    "explanation": "ARV membantu mengendalikan HIV. Tenaga kesehatan memantau pengobatan, termasuk viral load; jangan mengubah atau menghentikan obat tanpa arahan mereka.",
+    "category": "Perawatan",
+    "source": "CDC — Treating HIV",
+    "sourceUrl": "https://www.cdc.gov/hiv/treatment/index.html",
+    "relatedSlug": "pengobatan-arv"
+  },
+  {
+    "id": "q13",
+    "question": "Saat ini sudah ada obat yang menyembuhkan HIV sepenuhnya.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "Belum ada obat yang menyembuhkan HIV. Namun dengan ARV dan perawatan berkelanjutan, HIV dapat dikelola sebagai kondisi kesehatan kronis.",
+    "category": "Dasar HIV",
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "apa-itu-hiv"
+  },
+  {
+    "id": "q14",
+    "question": "Gejala mirip flu pasti berarti seseorang terinfeksi HIV.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "Gejala seperti demam, sakit kepala, ruam, dan sakit tenggorokan juga muncul pada banyak penyakit lain. Hanya tes yang dapat memastikan status HIV.",
+    "category": "Tes",
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "gejala-awal-hiv"
+  },
+  {
+    "id": "q15",
+    "question": "PrEP melindungi dari semua infeksi menular seksual.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "PrEP mengurangi risiko HIV, tetapi tidak mencegah infeksi menular seksual lain atau kehamilan.",
+    "category": "Pencegahan",
+    "source": "CDC — Preventing HIV with PrEP",
+    "sourceUrl": "https://www.cdc.gov/hiv/prevention/prep.html",
+    "relatedSlug": "prep-dan-pep"
+  },
+  {
+    "id": "q16",
+    "question": "Selain pil, kini ada PrEP dalam bentuk suntikan jangka panjang.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Fakta",
+    "explanation": "WHO merekomendasikan PrEP suntik kerja panjang, yaitu cabotegravir dan lenacapavir. Ketersediaannya berbeda antarnegara; tanyakan kepada fasilitas kesehatan.",
+    "category": "Pencegahan",
+    "source": "WHO — HIV and AIDS",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "relatedSlug": "prep-suntik"
+  },
+  {
+    "id": "q17",
+    "question": "Hasil positif pada tes mandiri HIV tidak perlu dikonfirmasi lagi.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "Hasil positif tes mandiri perlu dikonfirmasi dengan pemeriksaan lanjutan oleh tenaga kesehatan.",
+    "category": "Tes",
+    "source": "CDC — Getting Tested for HIV",
+    "sourceUrl": "https://www.cdc.gov/hiv/testing/index.html",
+    "relatedSlug": "tes-mandiri-hiv"
+  },
+  {
+    "id": "q18",
+    "question": "Bila PEP diresepkan, obat diminum setiap hari selama 28 hari.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Fakta",
+    "explanation": "Menurut CDC, PEP diminum setiap hari selama 28 hari. Jadwal dan dosis ditentukan tenaga kesehatan.",
+    "category": "Pencegahan",
+    "source": "CDC — Preventing HIV with PEP",
+    "sourceUrl": "https://www.cdc.gov/hiv/prevention/pep.html",
+    "relatedSlug": "prep-dan-pep"
+  },
+  {
+    "id": "q19",
+    "question": "Ibu hamil dengan HIV tidak dapat berbuat apa pun untuk melindungi bayinya.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "Tes saat hamil dan pengobatan ARV sedini mungkin dapat sangat mengurangi risiko penularan ke bayi. Rencana perawatan dibahas bersama tenaga kesehatan.",
     "category": "Perawatan",
     "source": "WHO — HIV and AIDS",
     "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
-    "relatedSlug": "pengobatan-arv"
+    "relatedSlug": "hiv-dan-kehamilan"
+  },
+  {
+    "id": "q20",
+    "question": "Orang dengan HIV berisiko menularkan HIV ke rekan kerja lewat kegiatan sehari-hari.",
+    "options": ["Mitos", "Fakta"],
+    "correctAnswer": "Mitos",
+    "explanation": "HIV tidak menular lewat bersalaman, makan bersama, atau bersin. Kemenkes menekankan bahwa orang dengan HIV berhak bekerja dan diperlakukan setara.",
+    "category": "Perawatan & relasi",
+    "source": "Kemenkes — Kemenkes Perkuat Akses Layanan HIV (3 Des 2026)",
+    "sourceUrl": "https://www.kemkes.go.id/id/kemenkes-perkuat-akses-layanan-hiv-dan-hapus-stigma-targetkan-eliminasi-aids-2030",
+    "relatedSlug": "dukungan-tanpa-stigma"
   }
 ]
